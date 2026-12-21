@@ -102,7 +102,12 @@ public static class WorldPacketExtensions
     /// <returns>A clone of the packet.</returns>
     public static IMessage RemovePlayerId(this IMessage packet)
     {
-        return packet;
+        var descriptor = packet.Descriptor;
+        var clone = descriptor.Parser.ParseFrom(packet.ToByteString());
+
+        // Clear() handles both proto3 optional (removes presence) and plain fields (resets to 0).
+        descriptor.FindFieldByName("player_id")?.Accessor.Clear(clone);
+        return clone;
     }
 
     /// <summary>

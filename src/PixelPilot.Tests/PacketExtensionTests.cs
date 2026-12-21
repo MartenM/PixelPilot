@@ -67,4 +67,55 @@ public class PacketExtensionTests
         var systemMessage = (IMessage) new SystemMessagePacket();
         Assert.That(systemMessage.GetPlayerId(), Is.EqualTo(null));
     }
+
+    [Test]
+    public void TestRemovePlayerIdOptionalField()
+    {
+        var original = new PlayerChatPacket()
+        {
+            PlayerId = 10,
+            Message = "Hello World"
+        };
+
+        var result = ((IMessage) original).RemovePlayerId();
+
+        Assert.That(result, Is.InstanceOf<PlayerChatPacket>());
+        var chat = (PlayerChatPacket) result;
+        Assert.That(chat.HasPlayerId, Is.False);
+        Assert.That(chat.Message, Is.EqualTo("Hello World"));
+
+        // Original should be left untouched.
+        Assert.That(result, Is.Not.SameAs(original));
+        Assert.That(original.HasPlayerId, Is.True);
+        Assert.That(original.PlayerId, Is.EqualTo(10));
+    }
+
+    [Test]
+    public void TestRemovePlayerIdPlainField()
+    {
+        var original = new PlayerLeftPacket()
+        {
+            PlayerId = 10,
+        };
+
+        var result = (PlayerLeftPacket) ((IMessage) original).RemovePlayerId();
+
+        Assert.That(result.PlayerId, Is.EqualTo(0));
+        Assert.That(original.PlayerId, Is.EqualTo(10));
+    }
+
+    [Test]
+    public void TestRemovePlayerIdWithoutField()
+    {
+        var original = new SystemMessagePacket()
+        {
+            Title = "Title",
+            Message = "Hello World"
+        };
+
+        var result = ((IMessage) original).RemovePlayerId();
+
+        Assert.That(result, Is.Not.SameAs(original));
+        Assert.That(result, Is.EqualTo(original));
+    }
 }
