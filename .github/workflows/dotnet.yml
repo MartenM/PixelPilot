@@ -114,7 +114,13 @@ jobs:
     if: needs.deploy-planner.outputs.new-tag-found == 'true'
     needs: deploy-planner
     runs-on: ubuntu-latest
-    env: 
+    # Must match the environment configured in the NuGet.org trusted publishing policy.
+    environment: production
+    # id-token: write is required for NuGet Trusted Publishing (OIDC).
+    permissions:
+      contents: read
+      id-token: write
+    env:
       ReleaseTextFile: ${{ github.workspace }}/release.txt
     steps:
       - name: Checkout
@@ -141,6 +147,13 @@ jobs:
           retention-days: 7
           path: ${{ env.NuGetDirectory }}/*.nupkg
 
+      # Exchange the GitHub OIDC token for a short-lived NuGet API key (Trusted Publishing).
+      - name: NuGet login (OIDC)
+        uses: NuGet/login@v1
+        id: nuget-login
+        with:
+          user: ${{ secrets.NUGET_USER }}
+
       # Publish all NuGet packages to NuGet.org
       # Use --skip-duplicate to prevent errors if a package with the same version already exists.
       # If you retry a failed workflow, already published packages will be skipped without error.
@@ -150,7 +163,7 @@ jobs:
           for file in $( find ${{ env.NuGetDirectory }} -type f -name "*.nupkg" )
           do
             echo "📎 Pushing $file"
-            dotnet nuget push $file --api-key "${{ secrets.NUGET_TOKEN }}" --source https://api.nuget.org/v3/index.json --skip-duplicate
+            dotnet nuget push $file --api-key "${{ steps.nuget-login.outputs.NUGET_API_KEY }}" --source https://api.nuget.org/v3/index.json --skip-duplicate
           done
       
       # Create release text. Use commits up until the last vx.x.x tag to describe it.
