@@ -24,7 +24,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     static WorldReflection() {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
-            "Cgt3b3JsZC5wcm90bxIMV29ybGRQYWNrZXRzIs0lCgtXb3JsZFBhY2tldBIi",
+            "Cgt3b3JsZC5wcm90bxIMV29ybGRQYWNrZXRzIrQnCgtXb3JsZFBhY2tldBIi",
             "CgRwaW5nGAEgASgLMhIuV29ybGRQYWNrZXRzLlBpbmdIABI8ChJwbGF5ZXJf",
             "aW5pdF9wYWNrZXQYAiABKAsyHi5Xb3JsZFBhY2tldHMuUGxheWVySW5pdFBh",
             "Y2tldEgAEkYKFHBsYXllcl9pbml0X3JlY2VpdmVkGAMgASgLMiYuV29ybGRQ",
@@ -73,346 +73,378 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
             "VAofZ2FtZV90aWNrc19zeW5jX3Jlc3BvbnNlX3BhY2tldBgrIAEoCzIpLldv",
             "cmxkUGFja2V0cy5HYW1lVGlja3NTeW5jUmVzcG9uc2VQYWNrZXRIABJXCiBw",
             "bGF5ZXJfbGVhZGVyYm9hcmRfdXBkYXRlX3BhY2tldBg8IAEoCzIrLldvcmxk",
-            "UGFja2V0cy5QbGF5ZXJMZWFkZXJib2FyZFVwZGF0ZVBhY2tldEgAEkIKFWZy",
-            "aWVuZF9yZXF1ZXN0X3BhY2tldBg+IAEoCzIhLldvcmxkUGFja2V0cy5Gcmll",
-            "bmRSZXF1ZXN0UGFja2V0SAASQAoUZnJpZW5kX3VwZGF0ZV9wYWNrZXQYPyAB",
-            "KAsyIC5Xb3JsZFBhY2tldHMuRnJpZW5kVXBkYXRlUGFja2V0SAASTQobZ2hv",
-            "c3RfcmVwbGF5X3JlcXVlc3RfcGFja2V0GEAgASgLMiYuV29ybGRQYWNrZXRz",
-            "Lkdob3N0UmVwbGF5UmVxdWVzdFBhY2tldEgAEj4KE2dob3N0X3JlcGxheV9w",
-            "YWNrZXQYQSABKAsyHy5Xb3JsZFBhY2tldHMuR2hvc3RSZXBsYXlQYWNrZXRI",
-            "ABJCChV3b3JsZF9yZWxvYWRlZF9wYWNrZXQYGiABKAsyIS5Xb3JsZFBhY2tl",
-            "dHMuV29ybGRSZWxvYWRlZFBhY2tldEgAEkAKFHdvcmxkX2NsZWFyZWRfcGFj",
-            "a2V0GBsgASgLMiAuV29ybGRQYWNrZXRzLldvcmxkQ2xlYXJlZFBhY2tldEgA",
-            "EkcKGHdvcmxkX21ldGFfdXBkYXRlX3BhY2tldBgcIAEoCzIjLldvcmxkUGFj",
-            "a2V0cy5Xb3JsZE1ldGFVcGRhdGVQYWNrZXRIABJJChl3b3JsZF9ibG9ja19w",
-            "bGFjZWRfcGFja2V0GB0gASgLMiQuV29ybGRQYWNrZXRzLldvcmxkQmxvY2tQ",
-            "bGFjZWRQYWNrZXRIABJJChl3b3JsZF9ibG9ja19maWxsZWRfcGFja2V0GB4g",
-            "ASgLMiQuV29ybGRQYWNrZXRzLldvcmxkQmxvY2tGaWxsZWRQYWNrZXRIABJY",
-            "CiF3b3JsZF9sYWJlbF91cHNlcnRfcmVxdWVzdF9wYWNrZXQYLiABKAsyKy5X",
-            "b3JsZFBhY2tldHMuV29ybGRMYWJlbFVwc2VydFJlcXVlc3RQYWNrZXRIABJY",
-            "CiF3b3JsZF9sYWJlbF9kZWxldGVfcmVxdWVzdF9wYWNrZXQYLyABKAsyKy5X",
-            "b3JsZFBhY2tldHMuV29ybGRMYWJlbERlbGV0ZVJlcXVlc3RQYWNrZXRIABJJ",
-            "Chl3b3JsZF9sYWJlbF91cHNlcnRfcGFja2V0GDAgASgLMiQuV29ybGRQYWNr",
-            "ZXRzLldvcmxkTGFiZWxVcHNlcnRQYWNrZXRIABJJChl3b3JsZF9sYWJlbF9k",
-            "ZWxldGVfcGFja2V0GDEgASgLMiQuV29ybGRQYWNrZXRzLldvcmxkTGFiZWxE",
-            "ZWxldGVQYWNrZXRIABI+ChN3b3JsZF92ZXJpZnlfcGFja2V0GDIgASgLMh8u",
-            "V29ybGRQYWNrZXRzLldvcmxkVmVyaWZ5UGFja2V0SAASPgoTd29ybGRfcmVz",
-            "aXplX3BhY2tldBgzIAEoCzIfLldvcmxkUGFja2V0cy5Xb3JsZFJlc2l6ZVBh",
-            "Y2tldEgAElYKIHdvcmxkX3pvbmVfdXBzZXJ0X3JlcXVlc3RfcGFja2V0GDQg",
-            "ASgLMiouV29ybGRQYWNrZXRzLldvcmxkWm9uZVVwc2VydFJlcXVlc3RQYWNr",
-            "ZXRIABJHChh3b3JsZF96b25lX3Vwc2VydF9wYWNrZXQYNSABKAsyIy5Xb3Js",
-            "ZFBhY2tldHMuV29ybGRab25lVXBzZXJ0UGFja2V0SAASVgogd29ybGRfem9u",
-            "ZV9kZWxldGVfcmVxdWVzdF9wYWNrZXQYNiABKAsyKi5Xb3JsZFBhY2tldHMu",
-            "V29ybGRab25lRGVsZXRlUmVxdWVzdFBhY2tldEgAEkcKGHdvcmxkX3pvbmVf",
-            "ZGVsZXRlX3BhY2tldBg3IAEoCzIjLldvcmxkUGFja2V0cy5Xb3JsZFpvbmVE",
-            "ZWxldGVQYWNrZXRIABJbCiN3b3JsZF96b25lX2FyZWFfZWRpdF9yZXF1ZXN0",
-            "X3BhY2tldBg4IAEoCzIsLldvcmxkUGFja2V0cy5Xb3JsZFpvbmVBcmVhRWRp",
-            "dFJlcXVlc3RQYWNrZXRIABJMCht3b3JsZF96b25lX2FyZWFfZWRpdF9wYWNr",
-            "ZXQYOSABKAsyJS5Xb3JsZFBhY2tldHMuV29ybGRab25lQXJlYUVkaXRQYWNr",
-            "ZXRIABJYCiF3b3JsZF96b25lX3Jlb3JkZXJfcmVxdWVzdF9wYWNrZXQYOiAB",
-            "KAsyKy5Xb3JsZFBhY2tldHMuV29ybGRab25lUmVvcmRlclJlcXVlc3RQYWNr",
-            "ZXRIABJJChl3b3JsZF96b25lX3Jlb3JkZXJfcGFja2V0GDsgASgLMiQuV29y",
-            "bGRQYWNrZXRzLldvcmxkWm9uZVJlb3JkZXJQYWNrZXRIABJUCh93b3JsZF9h",
-            "cmVhX3Bhc3RlX3JlcXVlc3RfcGFja2V0GD0gASgLMikuV29ybGRQYWNrZXRz",
-            "LldvcmxkQXJlYVBhc3RlUmVxdWVzdFBhY2tldEgAEkcKGG9sZF9jaGF0X21l",
-            "c3NhZ2VzX3BhY2tldBgfIAEoCzIjLldvcmxkUGFja2V0cy5PbGRDaGF0TWVz",
-            "c2FnZXNQYWNrZXRIABJCChVzeXN0ZW1fbWVzc2FnZV9wYWNrZXQYICABKAsy",
-            "IS5Xb3JsZFBhY2tldHMuU3lzdGVtTWVzc2FnZVBhY2tldEgAEk8KHGdsb2Jh",
-            "bF9zd2l0Y2hfY2hhbmdlZF9wYWNrZXQYISABKAsyJy5Xb3JsZFBhY2tldHMu",
-            "R2xvYmFsU3dpdGNoQ2hhbmdlZFBhY2tldEgAEksKGmdsb2JhbF9zd2l0Y2hf",
-            "cmVzZXRfcGFja2V0GCIgASgLMiUuV29ybGRQYWNrZXRzLkdsb2JhbFN3aXRj",
-            "aFJlc2V0UGFja2V0SAASSwoad29ybGRfYWN0aW9uX3VwZGF0ZV9wYWNrZXQY",
-            "IyABKAsyJS5Xb3JsZFBhY2tldHMuV29ybGRBY3Rpb25VcGRhdGVQYWNrZXRI",
-            "ABJQCh1jaGFuZ2Vfc2VjcmV0X2VkaXRfa2V5X3BhY2tldBgkIAEoCzInLldv",
-            "cmxkUGFja2V0cy5DaGFuZ2VTZWNyZXRFZGl0S2V5UGFja2V0SAASRAoWcGxh",
-            "eWVyX3NwZWN0YXRlX3BhY2tldBglIAEoCzIiLldvcmxkUGFja2V0cy5QbGF5",
-            "ZXJTcGVjdGF0ZVBhY2tldEgAElkKIXBsYXllcl9jb3VudGVyX3RyYW5zYWN0",
-            "aW9uX3BhY2tldBgmIAEoCzIsLldvcmxkUGFja2V0cy5QbGF5ZXJDb3VudGVy",
-            "VHJhbnNhY3Rpb25QYWNrZXRIABJTCh5wbGF5ZXJfc2V0X2NvbGxlY3RpYmxl",
-            "c19wYWNrZXQYJyABKAsyKS5Xb3JsZFBhY2tldHMuUGxheWVyU2V0Q29sbGVj",
-            "dGlibGVzUGFja2V0SAASLwoLcGxheWVyX3dvb3QYKCABKAsyGC5Xb3JsZFBh",
-            "Y2tldHMuUGxheWVyV29vdEgAQggKBnBhY2tldCIGCgRQaW5nIlkKGUdsb2Jh",
-            "bFN3aXRjaENoYW5nZWRQYWNrZXQSEQoJcGxheWVyX2lkGAEgASgFEhEKCXN3",
-            "aXRjaF9pZBgCIAEoBRIWCg5zd2l0Y2hfZW5hYmxlZBgDIAEoCCJEChdHbG9i",
-            "YWxTd2l0Y2hSZXNldFBhY2tldBIRCglwbGF5ZXJfaWQYASABKAUSFgoOc3dp",
-            "dGNoX2VuYWJsZWQYAiABKAgi2AEKE1N5c3RlbU1lc3NhZ2VQYWNrZXQSDQoF",
-            "dGl0bGUYASABKAkSDwoHbWVzc2FnZRgCIAEoCRI0CgR0eXBlGAMgASgOMiYu",
-            "V29ybGRQYWNrZXRzLlN5c3RlbU1lc3NhZ2VQYWNrZXQuVHlwZRIUCgxpc19i",
-            "cm9hZGNhc3QYBCABKAgSEQoEaWNvbhgFIAEoCUgAiAEBIjkKBFR5cGUSCAoE",
-            "Q0hBVBAAEgkKBVRPQVNUEAESCgoGRElBTE9HEAISEAoMTk9USUZJQ0FUSU9O",
-            "EANCBwoFX2ljb24iUAoVT2xkQ2hhdE1lc3NhZ2VzUGFja2V0EjcKEW9sZF9j",
-            "aGF0X21lc3NhZ2VzGAEgAygLMhwuV29ybGRQYWNrZXRzLk9sZENoYXRNZXNz",
-            "YWdlIk0KEVdvcmxkUmVzaXplUGFja2V0EgwKBGxlZnQYASABKAUSCwoDdG9w",
-            "GAIgASgFEg0KBXJpZ2h0GAMgASgFEg4KBmJvdHRvbRgEIAEoBSLLAQoXV29y",
-            "bGRBY3Rpb25VcGRhdGVQYWNrZXQSPAoGYWN0aW9uGAEgASgOMiwuV29ybGRQ",
-            "YWNrZXRzLldvcmxkQWN0aW9uVXBkYXRlUGFja2V0LkFjdGlvbhIUCgdlbmFi",
-            "bGVkGAIgASgISACIAQEiUAoGQWN0aW9uEg4KClNBVkVfV09STEQQABIQCgxS",
-            "RUxPQURfV09STEQQARIPCgtDTEVBUl9XT1JMRBADEhMKD0FVVE9fU0FWRV9X",
-            "T1JMRBAEQgoKCF9lbmFibGVkIjEKGUNoYW5nZVNlY3JldEVkaXRLZXlQYWNr",
-            "ZXQSFAoMbmV3X2VkaXRfa2V5GAEgASgJImkKHlBsYXllckNvdW50ZXJUcmFu",
-            "c2FjdGlvblBhY2tldBIWCglwbGF5ZXJfaWQYASABKAVIAIgBARISCgpjb3Vu",
-            "dGVyX2lkGAIgASgFEg0KBWNvdW50GAMgASgFQgwKCl9wbGF5ZXJfaWQigwIK",
-            "E1dvcmxkUmVsb2FkZWRQYWNrZXQSNwoSYmxvY2tfZGF0YV9wYWxldHRlGAEg",
-            "AygLMhsuV29ybGRQYWNrZXRzLkJsb2NrRGF0YUluZm8SHQoVYmFja2dyb3Vu",
-            "ZF9sYXllcl9kYXRhGAIgASgMEh0KFWZvcmVncm91bmRfbGF5ZXJfZGF0YRgD",
-            "IAEoDBIaChJvdmVybGF5X2xheWVyX2RhdGEYBCABKAwSMQoLdGV4dF9sYWJl",
-            "bHMYBSADKAsyHC5Xb3JsZFBhY2tldHMuUHJvdG9UZXh0TGFiZWwSJgoFem9u",
-            "ZXMYBiADKAsyFy5Xb3JsZFBhY2tldHMuUHJvdG9ab25lIhQKEldvcmxkQ2xl",
-            "YXJlZFBhY2tldCKTAQoPQmxvY2tGaWVsZFZhbHVlEhUKC2ludDMyX3ZhbHVl",
-            "GAEgASgFSAASFgoMdWludDMyX3ZhbHVlGAIgASgNSAASFgoMc3RyaW5nX3Zh",
-            "bHVlGAMgASgJSAASFAoKYm9vbF92YWx1ZRgEIAEoCEgAEhoKEGJ5dGVfYXJy",
-            "YXlfdmFsdWUYBSABKAxIAEIHCgV2YWx1ZSKeAgoWV29ybGRCbG9ja1BsYWNl",
-            "ZFBhY2tldBIWCglwbGF5ZXJfaWQYASABKAVIAIgBARItCglwb3NpdGlvbnMY",
-            "AiADKAsyGi5Xb3JsZFBhY2tldHMuUG9pbnRJbnRlZ2VyEg0KBWxheWVyGAMg",
-            "ASgFEhAKCGJsb2NrX2lkGAQgASgFEkAKBmZpZWxkcxgFIAMoCzIwLldvcmxk",
-            "UGFja2V0cy5Xb3JsZEJsb2NrUGxhY2VkUGFja2V0LkZpZWxkc0VudHJ5GkwK",
-            "C0ZpZWxkc0VudHJ5EgsKA2tleRgBIAEoCRIsCgV2YWx1ZRgCIAEoCzIdLldv",
-            "cmxkUGFja2V0cy5CbG9ja0ZpZWxkVmFsdWU6AjgBQgwKCl9wbGF5ZXJfaWQi",
-            "jQIKFldvcmxkQmxvY2tGaWxsZWRQYWNrZXQSLAoIcG9zaXRpb24YASABKAsy",
-            "Gi5Xb3JsZFBhY2tldHMuUG9pbnRJbnRlZ2VyEhQKDGlnbm9yZUxheWVycxgC",
-            "IAEoCBINCgVsYXllchgDIAEoBRIQCghibG9ja19pZBgEIAEoBRJACgZmaWVs",
-            "ZHMYBSADKAsyMC5Xb3JsZFBhY2tldHMuV29ybGRCbG9ja0ZpbGxlZFBhY2tl",
-            "dC5GaWVsZHNFbnRyeRpMCgtGaWVsZHNFbnRyeRILCgNrZXkYASABKAkSLAoF",
-            "dmFsdWUYAiABKAsyHS5Xb3JsZFBhY2tldHMuQmxvY2tGaWVsZFZhbHVlOgI4",
-            "ASI+ChVXb3JsZE1ldGFVcGRhdGVQYWNrZXQSJQoEbWV0YRgBIAEoCzIXLldv",
-            "cmxkUGFja2V0cy5Xb3JsZE1ldGEibgodV29ybGRMYWJlbFVwc2VydFJlcXVl",
-            "c3RQYWNrZXQSKwoFbGFiZWwYASABKAsyHC5Xb3JsZFBhY2tldHMuUHJvdG9U",
-            "ZXh0TGFiZWwSFAoHZmxvd19pZBgCIAEoCUgAiAEBQgoKCF9mbG93X2lkIisK",
-            "HVdvcmxkTGFiZWxEZWxldGVSZXF1ZXN0UGFja2V0EgoKAmlkGAEgASgJImcK",
-            "FldvcmxkTGFiZWxVcHNlcnRQYWNrZXQSKwoFbGFiZWwYASABKAsyHC5Xb3Js",
-            "ZFBhY2tldHMuUHJvdG9UZXh0TGFiZWwSFAoHZmxvd19pZBgCIAEoCUgAiAEB",
-            "QgoKCF9mbG93X2lkIiQKFldvcmxkTGFiZWxEZWxldGVQYWNrZXQSCgoCaWQY",
-            "ASABKAkiSAoRV29ybGRWZXJpZnlQYWNrZXQSEQoJdmVyaWZpZXJzGAEgAygF",
-            "EhIKCmRpZmZpY3VsdHkYAiABKAUSDAoEdGFncxgDIAMoCSJFChxXb3JsZFpv",
-            "bmVVcHNlcnRSZXF1ZXN0UGFja2V0EiUKBHpvbmUYASABKAsyFy5Xb3JsZFBh",
-            "Y2tldHMuUHJvdG9ab25lIj4KFVdvcmxkWm9uZVVwc2VydFBhY2tldBIlCgR6",
-            "b25lGAEgASgLMhcuV29ybGRQYWNrZXRzLlByb3RvWm9uZSIqChxXb3JsZFpv",
-            "bmVEZWxldGVSZXF1ZXN0UGFja2V0EgoKAmlkGAEgASgJIiMKFVdvcmxkWm9u",
-            "ZURlbGV0ZVBhY2tldBIKCgJpZBgBIAEoCSJzCh5Xb3JsZFpvbmVBcmVhRWRp",
-            "dFJlcXVlc3RQYWNrZXQSDwoHem9uZV9pZBgBIAEoCRIJCgF4GAIgASgFEgkK",
-            "AXkYAyABKAUSDQoFd2lkdGgYBCABKAUSDgoGaGVpZ2h0GAUgASgFEgsKA2Fk",
-            "ZBgGIAEoCCKSAQoXV29ybGRab25lQXJlYUVkaXRQYWNrZXQSFgoJcGxheWVy",
-            "X2lkGAEgASgFSACIAQESDwoHem9uZV9pZBgCIAEoCRIJCgF4GAMgASgFEgkK",
-            "AXkYBCABKAUSDQoFd2lkdGgYBSABKAUSDgoGaGVpZ2h0GAYgASgFEgsKA2Fk",
-            "ZBgHIAEoCEIMCgpfcGxheWVyX2lkIjoKHVdvcmxkWm9uZVJlb3JkZXJSZXF1",
-            "ZXN0UGFja2V0EgoKAmlkGAEgASgJEg0KBWluZGV4GAIgASgFIjMKFldvcmxk",
-            "Wm9uZVJlb3JkZXJQYWNrZXQSCgoCaWQYASABKAkSDQoFaW5kZXgYAiABKAUi",
-            "lAIKG1dvcmxkQXJlYVBhc3RlUmVxdWVzdFBhY2tldBIqCgZvcmlnaW4YASAB",
-            "KAsyGi5Xb3JsZFBhY2tldHMuUG9pbnRJbnRlZ2VyEg0KBXdpZHRoGAIgASgF",
-            "Eg4KBmhlaWdodBgDIAEoBRIsCgdwYWxldHRlGAQgAygLMhsuV29ybGRQYWNr",
-            "ZXRzLkJsb2NrRGF0YUluZm8SHQoVYmFja2dyb3VuZF9sYXllcl9kYXRhGAUg",
-            "ASgMEh0KFWZvcmVncm91bmRfbGF5ZXJfZGF0YRgGIAEoDBIaChJvdmVybGF5",
-            "X2xheWVyX2RhdGEYByABKAwSFQoIYmF0Y2hfaWQYCCABKA1IAIgBAUILCglf",
-            "YmF0Y2hfaWQipQQKEFBsYXllckluaXRQYWNrZXQSOQoRcGxheWVyX3Byb3Bl",
-            "cnRpZXMYASABKAsyHi5Xb3JsZFBhY2tldHMuUGxheWVyUHJvcGVydGllcxIr",
-            "Cgp3b3JsZF9tZXRhGAIgASgLMhcuV29ybGRQYWNrZXRzLldvcmxkTWV0YRIT",
-            "Cgt3b3JsZF93aWR0aBgDIAEoBRIUCgx3b3JsZF9oZWlnaHQYBCABKAUSGwoT",
-            "Z2xvYmFsX3N3aXRjaF9zdGF0ZRgFIAEoDBItCgtwbGF5ZXJfd29vdBgGIAEo",
-            "CzIYLldvcmxkUGFja2V0cy5QbGF5ZXJXb290EjEKC3RleHRfbGFiZWxzGAcg",
-            "AygLMhwuV29ybGRQYWNrZXRzLlByb3RvVGV4dExhYmVsEjcKEmJsb2NrX2Rh",
-            "dGFfcGFsZXR0ZRgIIAMoCzIbLldvcmxkUGFja2V0cy5CbG9ja0RhdGFJbmZv",
-            "Eh0KFWJhY2tncm91bmRfbGF5ZXJfZGF0YRgJIAEoDBIdChVmb3JlZ3JvdW5k",
-            "X2xheWVyX2RhdGEYCiABKAwSGgoSb3ZlcmxheV9sYXllcl9kYXRhGAsgASgM",
-            "EhkKEWdhbWVfZWxhcHNlZF90aW1lGAwgASgDEhMKC293bmVkX2l0ZW1zGA0g",
-            "AygJEiYKBXpvbmVzGA4gAygLMhcuV29ybGRQYWNrZXRzLlByb3RvWm9uZRIU",
-            "Cgxpc19jb21wbGV0ZWQYDyABKAgiqAEKDUJsb2NrRGF0YUluZm8SEAoIYmxv",
-            "Y2tfaWQYASABKAUSNwoGZmllbGRzGAIgAygLMicuV29ybGRQYWNrZXRzLkJs",
-            "b2NrRGF0YUluZm8uRmllbGRzRW50cnkaTAoLRmllbGRzRW50cnkSCwoDa2V5",
-            "GAEgASgJEiwKBXZhbHVlGAIgASgLMh0uV29ybGRQYWNrZXRzLkJsb2NrRmll",
-            "bGRWYWx1ZToCOAEiGgoYUGxheWVySW5pdFJlY2VpdmVkUGFja2V0IkgKElBs",
-            "YXllckpvaW5lZFBhY2tldBIyCgpwcm9wZXJ0aWVzGAEgASgLMh4uV29ybGRQ",
-            "YWNrZXRzLlBsYXllclByb3BlcnRpZXMiJQoQUGxheWVyTGVmdFBhY2tldBIR",
-            "CglwbGF5ZXJfaWQYASABKAUiSQoQUGxheWVyQ2hhdFBhY2tldBIWCglwbGF5",
-            "ZXJfaWQYASABKAVIAIgBARIPCgdtZXNzYWdlGAIgASgJQgwKCl9wbGF5ZXJf",
-            "aWQiWQoYUGxheWVyVXBkYXRlUmlnaHRzUGFja2V0EhEKCXBsYXllcl9pZBgB",
-            "IAEoBRIqCgZyaWdodHMYAiABKAsyGi5Xb3JsZFBhY2tldHMuUGxheWVyUmln",
-            "aHRzIrMCChFQbGF5ZXJNb3ZlZFBhY2tldBIWCglwbGF5ZXJfaWQYASABKAVI",
-            "AIgBARIrCghwb3NpdGlvbhgCIAEoCzIZLldvcmxkUGFja2V0cy5Qb2ludERv",
-            "dWJsZRISCgp2ZWxvY2l0eV94GAMgASgBEhIKCnZlbG9jaXR5X3kYBCABKAES",
-            "EgoKbW9kaWZpZXJfeBgFIAEoARISCgptb2RpZmllcl95GAYgASgBEhIKCmhv",
-            "cml6b250YWwYByABKAUSEAoIdmVydGljYWwYCCABKAUSEgoKc3BhY2VfZG93",
-            "bhgJIAEoCBIXCg9zcGFjZV9qdXN0X2Rvd24YCiABKAgSFwoPanVzdF90ZWxl",
-            "cG9ydGVkGAsgASgIEg8KB3RpY2tfaWQYDCABKAVCDAoKX3BsYXllcl9pZCJr",
-            "ChZQbGF5ZXJUZWxlcG9ydGVkUGFja2V0EhYKCXBsYXllcl9pZBgBIAEoBUgA",
-            "iAEBEisKCHBvc2l0aW9uGAIgASgLMhkuV29ybGRQYWNrZXRzLlBvaW50RG91",
-            "YmxlQgwKCl9wbGF5ZXJfaWQiTQoSUGxheWVyU21pbGV5UGFja2V0EhYKCXBs",
-            "YXllcl9pZBgBIAEoBUgAiAEBEhEKCXNtaWxleV9pZBgCIAEoCUIMCgpfcGxh",
-            "eWVyX2lkIl0KEFBsYXllckF1cmFQYWNrZXQSFgoJcGxheWVyX2lkGAEgASgF",
-            "SACIAQESDwoHYXVyYV9pZBgCIAEoCRISCgphdXJhX2NvbG9yGAMgASgNQgwK",
-            "Cl9wbGF5ZXJfaWQiVQoUUGxheWVyU3BlY3RhdGVQYWNrZXQSFgoJcGxheWVy",
-            "X2lkGAEgASgFSACIAQESFwoPc3BlY3RhdGVfcGxheWVyGAIgASgFQgwKCl9w",
-            "bGF5ZXJfaWQiTAoTUGxheWVyR29kTW9kZVBhY2tldBIWCglwbGF5ZXJfaWQY",
-            "ASABKAVIAIgBARIPCgdlbmFibGVkGAIgASgIQgwKCl9wbGF5ZXJfaWQiTAoT",
-            "UGxheWVyTW9kTW9kZVBhY2tldBIWCglwbGF5ZXJfaWQYASABKAVIAIgBARIP",
-            "CgdlbmFibGVkGAIgASgIQgwKCl9wbGF5ZXJfaWQiOQoeUGxheWVyRW50ZXJT",
-            "ZWNyZXRFZGl0S2V5UGFja2V0EhcKD3NlY3JldF9lZGl0X2tleRgBIAEoCSJp",
-            "ChNQbGF5ZXJSZXNwYXduUGFja2V0EhYKCXBsYXllcl9pZBgBIAEoBUgAiAEB",
-            "EiwKCHBvc2l0aW9uGAIgASgLMhouV29ybGRQYWNrZXRzLlBvaW50SW50ZWdl",
-            "ckIMCgpfcGxheWVyX2lkInkKEVBsYXllclJlc2V0UGFja2V0EhYKCXBsYXll",
+            "UGFja2V0cy5QbGF5ZXJMZWFkZXJib2FyZFVwZGF0ZVBhY2tldEgAEjoKEXBs",
+            "YXllcl9hZmtfcGFja2V0GEIgASgLMh0uV29ybGRQYWNrZXRzLlBsYXllckFm",
+            "a1BhY2tldEgAEkIKFWZyaWVuZF9yZXF1ZXN0X3BhY2tldBg+IAEoCzIhLldv",
+            "cmxkUGFja2V0cy5GcmllbmRSZXF1ZXN0UGFja2V0SAASQAoUZnJpZW5kX3Vw",
+            "ZGF0ZV9wYWNrZXQYPyABKAsyIC5Xb3JsZFBhY2tldHMuRnJpZW5kVXBkYXRl",
+            "UGFja2V0SAASTQobZ2hvc3RfcmVwbGF5X3JlcXVlc3RfcGFja2V0GEAgASgL",
+            "MiYuV29ybGRQYWNrZXRzLkdob3N0UmVwbGF5UmVxdWVzdFBhY2tldEgAEj4K",
+            "E2dob3N0X3JlcGxheV9wYWNrZXQYQSABKAsyHy5Xb3JsZFBhY2tldHMuR2hv",
+            "c3RSZXBsYXlQYWNrZXRIABJbCiJjb21tYW5kX3N1Z2dlc3Rpb25zX3JlcXVl",
+            "c3RfcGFja2V0GEMgASgLMi0uV29ybGRQYWNrZXRzLkNvbW1hbmRTdWdnZXN0",
+            "aW9uc1JlcXVlc3RQYWNrZXRIABJMChpjb21tYW5kX3N1Z2dlc3Rpb25zX3Bh",
+            "Y2tldBhEIAEoCzImLldvcmxkUGFja2V0cy5Db21tYW5kU3VnZ2VzdGlvbnNQ",
+            "YWNrZXRIABJCChV3b3JsZF9yZWxvYWRlZF9wYWNrZXQYGiABKAsyIS5Xb3Js",
+            "ZFBhY2tldHMuV29ybGRSZWxvYWRlZFBhY2tldEgAEkAKFHdvcmxkX2NsZWFy",
+            "ZWRfcGFja2V0GBsgASgLMiAuV29ybGRQYWNrZXRzLldvcmxkQ2xlYXJlZFBh",
+            "Y2tldEgAEkcKGHdvcmxkX21ldGFfdXBkYXRlX3BhY2tldBgcIAEoCzIjLldv",
+            "cmxkUGFja2V0cy5Xb3JsZE1ldGFVcGRhdGVQYWNrZXRIABJJChl3b3JsZF9i",
+            "bG9ja19wbGFjZWRfcGFja2V0GB0gASgLMiQuV29ybGRQYWNrZXRzLldvcmxk",
+            "QmxvY2tQbGFjZWRQYWNrZXRIABJJChl3b3JsZF9ibG9ja19maWxsZWRfcGFj",
+            "a2V0GB4gASgLMiQuV29ybGRQYWNrZXRzLldvcmxkQmxvY2tGaWxsZWRQYWNr",
+            "ZXRIABJYCiF3b3JsZF9sYWJlbF91cHNlcnRfcmVxdWVzdF9wYWNrZXQYLiAB",
+            "KAsyKy5Xb3JsZFBhY2tldHMuV29ybGRMYWJlbFVwc2VydFJlcXVlc3RQYWNr",
+            "ZXRIABJYCiF3b3JsZF9sYWJlbF9kZWxldGVfcmVxdWVzdF9wYWNrZXQYLyAB",
+            "KAsyKy5Xb3JsZFBhY2tldHMuV29ybGRMYWJlbERlbGV0ZVJlcXVlc3RQYWNr",
+            "ZXRIABJJChl3b3JsZF9sYWJlbF91cHNlcnRfcGFja2V0GDAgASgLMiQuV29y",
+            "bGRQYWNrZXRzLldvcmxkTGFiZWxVcHNlcnRQYWNrZXRIABJJChl3b3JsZF9s",
+            "YWJlbF9kZWxldGVfcGFja2V0GDEgASgLMiQuV29ybGRQYWNrZXRzLldvcmxk",
+            "TGFiZWxEZWxldGVQYWNrZXRIABI+ChN3b3JsZF92ZXJpZnlfcGFja2V0GDIg",
+            "ASgLMh8uV29ybGRQYWNrZXRzLldvcmxkVmVyaWZ5UGFja2V0SAASPgoTd29y",
+            "bGRfcmVzaXplX3BhY2tldBgzIAEoCzIfLldvcmxkUGFja2V0cy5Xb3JsZFJl",
+            "c2l6ZVBhY2tldEgAElYKIHdvcmxkX3pvbmVfdXBzZXJ0X3JlcXVlc3RfcGFj",
+            "a2V0GDQgASgLMiouV29ybGRQYWNrZXRzLldvcmxkWm9uZVVwc2VydFJlcXVl",
+            "c3RQYWNrZXRIABJHChh3b3JsZF96b25lX3Vwc2VydF9wYWNrZXQYNSABKAsy",
+            "Iy5Xb3JsZFBhY2tldHMuV29ybGRab25lVXBzZXJ0UGFja2V0SAASVgogd29y",
+            "bGRfem9uZV9kZWxldGVfcmVxdWVzdF9wYWNrZXQYNiABKAsyKi5Xb3JsZFBh",
+            "Y2tldHMuV29ybGRab25lRGVsZXRlUmVxdWVzdFBhY2tldEgAEkcKGHdvcmxk",
+            "X3pvbmVfZGVsZXRlX3BhY2tldBg3IAEoCzIjLldvcmxkUGFja2V0cy5Xb3Js",
+            "ZFpvbmVEZWxldGVQYWNrZXRIABJbCiN3b3JsZF96b25lX2FyZWFfZWRpdF9y",
+            "ZXF1ZXN0X3BhY2tldBg4IAEoCzIsLldvcmxkUGFja2V0cy5Xb3JsZFpvbmVB",
+            "cmVhRWRpdFJlcXVlc3RQYWNrZXRIABJMCht3b3JsZF96b25lX2FyZWFfZWRp",
+            "dF9wYWNrZXQYOSABKAsyJS5Xb3JsZFBhY2tldHMuV29ybGRab25lQXJlYUVk",
+            "aXRQYWNrZXRIABJYCiF3b3JsZF96b25lX3Jlb3JkZXJfcmVxdWVzdF9wYWNr",
+            "ZXQYOiABKAsyKy5Xb3JsZFBhY2tldHMuV29ybGRab25lUmVvcmRlclJlcXVl",
+            "c3RQYWNrZXRIABJJChl3b3JsZF96b25lX3Jlb3JkZXJfcGFja2V0GDsgASgL",
+            "MiQuV29ybGRQYWNrZXRzLldvcmxkWm9uZVJlb3JkZXJQYWNrZXRIABJUCh93",
+            "b3JsZF9hcmVhX3Bhc3RlX3JlcXVlc3RfcGFja2V0GD0gASgLMikuV29ybGRQ",
+            "YWNrZXRzLldvcmxkQXJlYVBhc3RlUmVxdWVzdFBhY2tldEgAEkcKGG9sZF9j",
+            "aGF0X21lc3NhZ2VzX3BhY2tldBgfIAEoCzIjLldvcmxkUGFja2V0cy5PbGRD",
+            "aGF0TWVzc2FnZXNQYWNrZXRIABJCChVzeXN0ZW1fbWVzc2FnZV9wYWNrZXQY",
+            "ICABKAsyIS5Xb3JsZFBhY2tldHMuU3lzdGVtTWVzc2FnZVBhY2tldEgAEk8K",
+            "HGdsb2JhbF9zd2l0Y2hfY2hhbmdlZF9wYWNrZXQYISABKAsyJy5Xb3JsZFBh",
+            "Y2tldHMuR2xvYmFsU3dpdGNoQ2hhbmdlZFBhY2tldEgAEksKGmdsb2JhbF9z",
+            "d2l0Y2hfcmVzZXRfcGFja2V0GCIgASgLMiUuV29ybGRQYWNrZXRzLkdsb2Jh",
+            "bFN3aXRjaFJlc2V0UGFja2V0SAASSwoad29ybGRfYWN0aW9uX3VwZGF0ZV9w",
+            "YWNrZXQYIyABKAsyJS5Xb3JsZFBhY2tldHMuV29ybGRBY3Rpb25VcGRhdGVQ",
+            "YWNrZXRIABJQCh1jaGFuZ2Vfc2VjcmV0X2VkaXRfa2V5X3BhY2tldBgkIAEo",
+            "CzInLldvcmxkUGFja2V0cy5DaGFuZ2VTZWNyZXRFZGl0S2V5UGFja2V0SAAS",
+            "RAoWcGxheWVyX3NwZWN0YXRlX3BhY2tldBglIAEoCzIiLldvcmxkUGFja2V0",
+            "cy5QbGF5ZXJTcGVjdGF0ZVBhY2tldEgAElkKIXBsYXllcl9jb3VudGVyX3Ry",
+            "YW5zYWN0aW9uX3BhY2tldBgmIAEoCzIsLldvcmxkUGFja2V0cy5QbGF5ZXJD",
+            "b3VudGVyVHJhbnNhY3Rpb25QYWNrZXRIABJTCh5wbGF5ZXJfc2V0X2NvbGxl",
+            "Y3RpYmxlc19wYWNrZXQYJyABKAsyKS5Xb3JsZFBhY2tldHMuUGxheWVyU2V0",
+            "Q29sbGVjdGlibGVzUGFja2V0SAASLwoLcGxheWVyX3dvb3QYKCABKAsyGC5X",
+            "b3JsZFBhY2tldHMuUGxheWVyV29vdEgAQggKBnBhY2tldCIGCgRQaW5nIlkK",
+            "GUdsb2JhbFN3aXRjaENoYW5nZWRQYWNrZXQSEQoJcGxheWVyX2lkGAEgASgF",
+            "EhEKCXN3aXRjaF9pZBgCIAEoBRIWCg5zd2l0Y2hfZW5hYmxlZBgDIAEoCCJE",
+            "ChdHbG9iYWxTd2l0Y2hSZXNldFBhY2tldBIRCglwbGF5ZXJfaWQYASABKAUS",
+            "FgoOc3dpdGNoX2VuYWJsZWQYAiABKAgi2AEKE1N5c3RlbU1lc3NhZ2VQYWNr",
+            "ZXQSDQoFdGl0bGUYASABKAkSDwoHbWVzc2FnZRgCIAEoCRI0CgR0eXBlGAMg",
+            "ASgOMiYuV29ybGRQYWNrZXRzLlN5c3RlbU1lc3NhZ2VQYWNrZXQuVHlwZRIU",
+            "Cgxpc19icm9hZGNhc3QYBCABKAgSEQoEaWNvbhgFIAEoCUgAiAEBIjkKBFR5",
+            "cGUSCAoEQ0hBVBAAEgkKBVRPQVNUEAESCgoGRElBTE9HEAISEAoMTk9USUZJ",
+            "Q0FUSU9OEANCBwoFX2ljb24iUAoVT2xkQ2hhdE1lc3NhZ2VzUGFja2V0EjcK",
+            "EW9sZF9jaGF0X21lc3NhZ2VzGAEgAygLMhwuV29ybGRQYWNrZXRzLk9sZENo",
+            "YXRNZXNzYWdlIk0KEVdvcmxkUmVzaXplUGFja2V0EgwKBGxlZnQYASABKAUS",
+            "CwoDdG9wGAIgASgFEg0KBXJpZ2h0GAMgASgFEg4KBmJvdHRvbRgEIAEoBSLL",
+            "AQoXV29ybGRBY3Rpb25VcGRhdGVQYWNrZXQSPAoGYWN0aW9uGAEgASgOMiwu",
+            "V29ybGRQYWNrZXRzLldvcmxkQWN0aW9uVXBkYXRlUGFja2V0LkFjdGlvbhIU",
+            "CgdlbmFibGVkGAIgASgISACIAQEiUAoGQWN0aW9uEg4KClNBVkVfV09STEQQ",
+            "ABIQCgxSRUxPQURfV09STEQQARIPCgtDTEVBUl9XT1JMRBADEhMKD0FVVE9f",
+            "U0FWRV9XT1JMRBAEQgoKCF9lbmFibGVkIjEKGUNoYW5nZVNlY3JldEVkaXRL",
+            "ZXlQYWNrZXQSFAoMbmV3X2VkaXRfa2V5GAEgASgJImkKHlBsYXllckNvdW50",
+            "ZXJUcmFuc2FjdGlvblBhY2tldBIWCglwbGF5ZXJfaWQYASABKAVIAIgBARIS",
+            "Cgpjb3VudGVyX2lkGAIgASgFEg0KBWNvdW50GAMgASgFQgwKCl9wbGF5ZXJf",
+            "aWQigwIKE1dvcmxkUmVsb2FkZWRQYWNrZXQSNwoSYmxvY2tfZGF0YV9wYWxl",
+            "dHRlGAEgAygLMhsuV29ybGRQYWNrZXRzLkJsb2NrRGF0YUluZm8SHQoVYmFj",
+            "a2dyb3VuZF9sYXllcl9kYXRhGAIgASgMEh0KFWZvcmVncm91bmRfbGF5ZXJf",
+            "ZGF0YRgDIAEoDBIaChJvdmVybGF5X2xheWVyX2RhdGEYBCABKAwSMQoLdGV4",
+            "dF9sYWJlbHMYBSADKAsyHC5Xb3JsZFBhY2tldHMuUHJvdG9UZXh0TGFiZWwS",
+            "JgoFem9uZXMYBiADKAsyFy5Xb3JsZFBhY2tldHMuUHJvdG9ab25lIhQKEldv",
+            "cmxkQ2xlYXJlZFBhY2tldCKTAQoPQmxvY2tGaWVsZFZhbHVlEhUKC2ludDMy",
+            "X3ZhbHVlGAEgASgFSAASFgoMdWludDMyX3ZhbHVlGAIgASgNSAASFgoMc3Ry",
+            "aW5nX3ZhbHVlGAMgASgJSAASFAoKYm9vbF92YWx1ZRgEIAEoCEgAEhoKEGJ5",
+            "dGVfYXJyYXlfdmFsdWUYBSABKAxIAEIHCgV2YWx1ZSKeAgoWV29ybGRCbG9j",
+            "a1BsYWNlZFBhY2tldBIWCglwbGF5ZXJfaWQYASABKAVIAIgBARItCglwb3Np",
+            "dGlvbnMYAiADKAsyGi5Xb3JsZFBhY2tldHMuUG9pbnRJbnRlZ2VyEg0KBWxh",
+            "eWVyGAMgASgFEhAKCGJsb2NrX2lkGAQgASgFEkAKBmZpZWxkcxgFIAMoCzIw",
+            "LldvcmxkUGFja2V0cy5Xb3JsZEJsb2NrUGxhY2VkUGFja2V0LkZpZWxkc0Vu",
+            "dHJ5GkwKC0ZpZWxkc0VudHJ5EgsKA2tleRgBIAEoCRIsCgV2YWx1ZRgCIAEo",
+            "CzIdLldvcmxkUGFja2V0cy5CbG9ja0ZpZWxkVmFsdWU6AjgBQgwKCl9wbGF5",
+            "ZXJfaWQijQIKFldvcmxkQmxvY2tGaWxsZWRQYWNrZXQSLAoIcG9zaXRpb24Y",
+            "ASABKAsyGi5Xb3JsZFBhY2tldHMuUG9pbnRJbnRlZ2VyEhQKDGlnbm9yZUxh",
+            "eWVycxgCIAEoCBINCgVsYXllchgDIAEoBRIQCghibG9ja19pZBgEIAEoBRJA",
+            "CgZmaWVsZHMYBSADKAsyMC5Xb3JsZFBhY2tldHMuV29ybGRCbG9ja0ZpbGxl",
+            "ZFBhY2tldC5GaWVsZHNFbnRyeRpMCgtGaWVsZHNFbnRyeRILCgNrZXkYASAB",
+            "KAkSLAoFdmFsdWUYAiABKAsyHS5Xb3JsZFBhY2tldHMuQmxvY2tGaWVsZFZh",
+            "bHVlOgI4ASI+ChVXb3JsZE1ldGFVcGRhdGVQYWNrZXQSJQoEbWV0YRgBIAEo",
+            "CzIXLldvcmxkUGFja2V0cy5Xb3JsZE1ldGEibgodV29ybGRMYWJlbFVwc2Vy",
+            "dFJlcXVlc3RQYWNrZXQSKwoFbGFiZWwYASABKAsyHC5Xb3JsZFBhY2tldHMu",
+            "UHJvdG9UZXh0TGFiZWwSFAoHZmxvd19pZBgCIAEoCUgAiAEBQgoKCF9mbG93",
+            "X2lkIisKHVdvcmxkTGFiZWxEZWxldGVSZXF1ZXN0UGFja2V0EgoKAmlkGAEg",
+            "ASgJImcKFldvcmxkTGFiZWxVcHNlcnRQYWNrZXQSKwoFbGFiZWwYASABKAsy",
+            "HC5Xb3JsZFBhY2tldHMuUHJvdG9UZXh0TGFiZWwSFAoHZmxvd19pZBgCIAEo",
+            "CUgAiAEBQgoKCF9mbG93X2lkIiQKFldvcmxkTGFiZWxEZWxldGVQYWNrZXQS",
+            "CgoCaWQYASABKAkiSAoRV29ybGRWZXJpZnlQYWNrZXQSEQoJdmVyaWZpZXJz",
+            "GAEgAygFEhIKCmRpZmZpY3VsdHkYAiABKAUSDAoEdGFncxgDIAMoCSJFChxX",
+            "b3JsZFpvbmVVcHNlcnRSZXF1ZXN0UGFja2V0EiUKBHpvbmUYASABKAsyFy5X",
+            "b3JsZFBhY2tldHMuUHJvdG9ab25lIj4KFVdvcmxkWm9uZVVwc2VydFBhY2tl",
+            "dBIlCgR6b25lGAEgASgLMhcuV29ybGRQYWNrZXRzLlByb3RvWm9uZSIqChxX",
+            "b3JsZFpvbmVEZWxldGVSZXF1ZXN0UGFja2V0EgoKAmlkGAEgASgJIiMKFVdv",
+            "cmxkWm9uZURlbGV0ZVBhY2tldBIKCgJpZBgBIAEoCSJzCh5Xb3JsZFpvbmVB",
+            "cmVhRWRpdFJlcXVlc3RQYWNrZXQSDwoHem9uZV9pZBgBIAEoCRIJCgF4GAIg",
+            "ASgFEgkKAXkYAyABKAUSDQoFd2lkdGgYBCABKAUSDgoGaGVpZ2h0GAUgASgF",
+            "EgsKA2FkZBgGIAEoCCKSAQoXV29ybGRab25lQXJlYUVkaXRQYWNrZXQSFgoJ",
+            "cGxheWVyX2lkGAEgASgFSACIAQESDwoHem9uZV9pZBgCIAEoCRIJCgF4GAMg",
+            "ASgFEgkKAXkYBCABKAUSDQoFd2lkdGgYBSABKAUSDgoGaGVpZ2h0GAYgASgF",
+            "EgsKA2FkZBgHIAEoCEIMCgpfcGxheWVyX2lkIjoKHVdvcmxkWm9uZVJlb3Jk",
+            "ZXJSZXF1ZXN0UGFja2V0EgoKAmlkGAEgASgJEg0KBWluZGV4GAIgASgFIjMK",
+            "FldvcmxkWm9uZVJlb3JkZXJQYWNrZXQSCgoCaWQYASABKAkSDQoFaW5kZXgY",
+            "AiABKAUilAIKG1dvcmxkQXJlYVBhc3RlUmVxdWVzdFBhY2tldBIqCgZvcmln",
+            "aW4YASABKAsyGi5Xb3JsZFBhY2tldHMuUG9pbnRJbnRlZ2VyEg0KBXdpZHRo",
+            "GAIgASgFEg4KBmhlaWdodBgDIAEoBRIsCgdwYWxldHRlGAQgAygLMhsuV29y",
+            "bGRQYWNrZXRzLkJsb2NrRGF0YUluZm8SHQoVYmFja2dyb3VuZF9sYXllcl9k",
+            "YXRhGAUgASgMEh0KFWZvcmVncm91bmRfbGF5ZXJfZGF0YRgGIAEoDBIaChJv",
+            "dmVybGF5X2xheWVyX2RhdGEYByABKAwSFQoIYmF0Y2hfaWQYCCABKA1IAIgB",
+            "AUILCglfYmF0Y2hfaWQipQQKEFBsYXllckluaXRQYWNrZXQSOQoRcGxheWVy",
+            "X3Byb3BlcnRpZXMYASABKAsyHi5Xb3JsZFBhY2tldHMuUGxheWVyUHJvcGVy",
+            "dGllcxIrCgp3b3JsZF9tZXRhGAIgASgLMhcuV29ybGRQYWNrZXRzLldvcmxk",
+            "TWV0YRITCgt3b3JsZF93aWR0aBgDIAEoBRIUCgx3b3JsZF9oZWlnaHQYBCAB",
+            "KAUSGwoTZ2xvYmFsX3N3aXRjaF9zdGF0ZRgFIAEoDBItCgtwbGF5ZXJfd29v",
+            "dBgGIAEoCzIYLldvcmxkUGFja2V0cy5QbGF5ZXJXb290EjEKC3RleHRfbGFi",
+            "ZWxzGAcgAygLMhwuV29ybGRQYWNrZXRzLlByb3RvVGV4dExhYmVsEjcKEmJs",
+            "b2NrX2RhdGFfcGFsZXR0ZRgIIAMoCzIbLldvcmxkUGFja2V0cy5CbG9ja0Rh",
+            "dGFJbmZvEh0KFWJhY2tncm91bmRfbGF5ZXJfZGF0YRgJIAEoDBIdChVmb3Jl",
+            "Z3JvdW5kX2xheWVyX2RhdGEYCiABKAwSGgoSb3ZlcmxheV9sYXllcl9kYXRh",
+            "GAsgASgMEhkKEWdhbWVfZWxhcHNlZF90aW1lGAwgASgDEhMKC293bmVkX2l0",
+            "ZW1zGA0gAygJEiYKBXpvbmVzGA4gAygLMhcuV29ybGRQYWNrZXRzLlByb3Rv",
+            "Wm9uZRIUCgxpc19jb21wbGV0ZWQYDyABKAgiqAEKDUJsb2NrRGF0YUluZm8S",
+            "EAoIYmxvY2tfaWQYASABKAUSNwoGZmllbGRzGAIgAygLMicuV29ybGRQYWNr",
+            "ZXRzLkJsb2NrRGF0YUluZm8uRmllbGRzRW50cnkaTAoLRmllbGRzRW50cnkS",
+            "CwoDa2V5GAEgASgJEiwKBXZhbHVlGAIgASgLMh0uV29ybGRQYWNrZXRzLkJs",
+            "b2NrRmllbGRWYWx1ZToCOAEiGgoYUGxheWVySW5pdFJlY2VpdmVkUGFja2V0",
+            "IkgKElBsYXllckpvaW5lZFBhY2tldBIyCgpwcm9wZXJ0aWVzGAEgASgLMh4u",
+            "V29ybGRQYWNrZXRzLlBsYXllclByb3BlcnRpZXMiJQoQUGxheWVyTGVmdFBh",
+            "Y2tldBIRCglwbGF5ZXJfaWQYASABKAUiSQoQUGxheWVyQ2hhdFBhY2tldBIW",
+            "CglwbGF5ZXJfaWQYASABKAVIAIgBARIPCgdtZXNzYWdlGAIgASgJQgwKCl9w",
+            "bGF5ZXJfaWQiWQoYUGxheWVyVXBkYXRlUmlnaHRzUGFja2V0EhEKCXBsYXll",
+            "cl9pZBgBIAEoBRIqCgZyaWdodHMYAiABKAsyGi5Xb3JsZFBhY2tldHMuUGxh",
+            "eWVyUmlnaHRzIrMCChFQbGF5ZXJNb3ZlZFBhY2tldBIWCglwbGF5ZXJfaWQY",
+            "ASABKAVIAIgBARIrCghwb3NpdGlvbhgCIAEoCzIZLldvcmxkUGFja2V0cy5Q",
+            "b2ludERvdWJsZRISCgp2ZWxvY2l0eV94GAMgASgBEhIKCnZlbG9jaXR5X3kY",
+            "BCABKAESEgoKbW9kaWZpZXJfeBgFIAEoARISCgptb2RpZmllcl95GAYgASgB",
+            "EhIKCmhvcml6b250YWwYByABKAUSEAoIdmVydGljYWwYCCABKAUSEgoKc3Bh",
+            "Y2VfZG93bhgJIAEoCBIXCg9zcGFjZV9qdXN0X2Rvd24YCiABKAgSFwoPanVz",
+            "dF90ZWxlcG9ydGVkGAsgASgIEg8KB3RpY2tfaWQYDCABKAVCDAoKX3BsYXll",
+            "cl9pZCJrChZQbGF5ZXJUZWxlcG9ydGVkUGFja2V0EhYKCXBsYXllcl9pZBgB",
+            "IAEoBUgAiAEBEisKCHBvc2l0aW9uGAIgASgLMhkuV29ybGRQYWNrZXRzLlBv",
+            "aW50RG91YmxlQgwKCl9wbGF5ZXJfaWQiTQoSUGxheWVyU21pbGV5UGFja2V0",
+            "EhYKCXBsYXllcl9pZBgBIAEoBUgAiAEBEhEKCXNtaWxleV9pZBgCIAEoCUIM",
+            "CgpfcGxheWVyX2lkIl0KEFBsYXllckF1cmFQYWNrZXQSFgoJcGxheWVyX2lk",
+            "GAEgASgFSACIAQESDwoHYXVyYV9pZBgCIAEoCRISCgphdXJhX2NvbG9yGAMg",
+            "ASgNQgwKCl9wbGF5ZXJfaWQiVQoUUGxheWVyU3BlY3RhdGVQYWNrZXQSFgoJ",
+            "cGxheWVyX2lkGAEgASgFSACIAQESFwoPc3BlY3RhdGVfcGxheWVyGAIgASgF",
+            "QgwKCl9wbGF5ZXJfaWQiTAoTUGxheWVyR29kTW9kZVBhY2tldBIWCglwbGF5",
+            "ZXJfaWQYASABKAVIAIgBARIPCgdlbmFibGVkGAIgASgIQgwKCl9wbGF5ZXJf",
+            "aWQiTAoTUGxheWVyTW9kTW9kZVBhY2tldBIWCglwbGF5ZXJfaWQYASABKAVI",
+            "AIgBARIPCgdlbmFibGVkGAIgASgIQgwKCl9wbGF5ZXJfaWQiOQoeUGxheWVy",
+            "RW50ZXJTZWNyZXRFZGl0S2V5UGFja2V0EhcKD3NlY3JldF9lZGl0X2tleRgB",
+            "IAEoCSJpChNQbGF5ZXJSZXNwYXduUGFja2V0EhYKCXBsYXllcl9pZBgBIAEo",
+            "BUgAiAEBEiwKCHBvc2l0aW9uGAIgASgLMhouV29ybGRQYWNrZXRzLlBvaW50",
+            "SW50ZWdlckIMCgpfcGxheWVyX2lkInkKEVBsYXllclJlc2V0UGFja2V0EhYK",
+            "CXBsYXllcl9pZBgBIAEoBUgAiAEBEjEKCHBvc2l0aW9uGAIgASgLMhouV29y",
+            "bGRQYWNrZXRzLlBvaW50SW50ZWdlckgBiAEBQgwKCl9wbGF5ZXJfaWRCCwoJ",
+            "X3Bvc2l0aW9uIrABChZQbGF5ZXJUb3VjaEJsb2NrUGFja2V0EhYKCXBsYXll",
             "cl9pZBgBIAEoBUgAiAEBEjEKCHBvc2l0aW9uGAIgASgLMhouV29ybGRQYWNr",
-            "ZXRzLlBvaW50SW50ZWdlckgBiAEBQgwKCl9wbGF5ZXJfaWRCCwoJX3Bvc2l0",
-            "aW9uIrABChZQbGF5ZXJUb3VjaEJsb2NrUGFja2V0EhYKCXBsYXllcl9pZBgB",
-            "IAEoBUgAiAEBEjEKCHBvc2l0aW9uGAIgASgLMhouV29ybGRQYWNrZXRzLlBv",
-            "aW50SW50ZWdlckgBiAEBEg0KBWxheWVyGAMgASgFEhAKCGJsb2NrX2lkGAQg",
-            "ASgFEg8KB3RpY2tfaWQYBSABKAVCDAoKX3BsYXllcl9pZEILCglfcG9zaXRp",
-            "b24itQEKFVBsYXllckFkZEVmZmVjdFBhY2tldBIRCglwbGF5ZXJfaWQYASAB",
-            "KAUSEQoJZWZmZWN0X2lkGAIgASgFEhUKCGR1cmF0aW9uGAMgASgFSACIAQES",
-            "FQoIc3RyZW5ndGgYBCABKAVIAYgBARIbCg5mcm9tX3BsYXllcl9pZBgFIAEo",
-            "BUgCiAEBQgsKCV9kdXJhdGlvbkILCglfc3RyZW5ndGhCEQoPX2Zyb21fcGxh",
-            "eWVyX2lkImwKGFBsYXllclJlbW92ZUVmZmVjdFBhY2tldBIRCglwbGF5ZXJf",
-            "aWQYASABKAUSEQoJZWZmZWN0X2lkGAIgASgFEhkKDHRvX3BsYXllcl9pZBgD",
-            "IAEoBUgAiAEBQg8KDV90b19wbGF5ZXJfaWQiLQoYUGxheWVyUmVzZXRFZmZl",
-            "Y3RzUGFja2V0EhEKCXBsYXllcl9pZBgBIAEoBSI3ChtQbGF5ZXJFeGNoYW5n",
-            "ZUVmZmVjdHNQYWNrZXQSGAoQdGFyZ2V0X3BsYXllcl9pZBgBIAEoBSJPChZQ",
-            "bGF5ZXJUZWFtVXBkYXRlUGFja2V0EhYKCXBsYXllcl9pZBgBIAEoBUgAiAEB",
-            "Eg8KB3RlYW1faWQYAiABKAVCDAoKX3BsYXllcl9pZCKKAQoaUGxheWVyQ291",
-            "bnRlcnNVcGRhdGVQYWNrZXQSFgoJcGxheWVyX2lkGAEgASgFSACIAQESDQoF",
-            "Y29pbnMYAiABKAUSEgoKYmx1ZV9jb2lucxgDIAEoBRIOCgZkZWF0aHMYBCAB",
-            "KAUSEwoLZnJvbV9zZXJ2ZXIYBSABKAhCDAoKX3BsYXllcl9pZCJxCh5QbGF5",
-            "ZXJMb2NhbFN3aXRjaENoYW5nZWRQYWNrZXQSFgoJcGxheWVyX2lkGAEgASgF",
-            "SACIAQESEQoJc3dpdGNoX2lkGAIgASgFEhYKDnN3aXRjaF9lbmFibGVkGAMg",
-            "ASgIQgwKCl9wbGF5ZXJfaWQiSQocUGxheWVyTG9jYWxTd2l0Y2hSZXNldFBh",
-            "Y2tldBIRCglwbGF5ZXJfaWQYASABKAUSFgoOc3dpdGNoX2VuYWJsZWQYAiAB",
-            "KAgiXgoZUGxheWVyRGlyZWN0TWVzc2FnZVBhY2tldBIWCg5mcm9tX3BsYXll",
-            "cl9pZBgBIAEoBRIYChB0YXJnZXRfcGxheWVyX2lkGAIgASgFEg8KB21lc3Nh",
-            "Z2UYAyABKAkicgobUGxheWVyU2V0Q29sbGVjdGlibGVzUGFja2V0EhYKCXBs",
-            "YXllcl9pZBgBIAEoBUgAiAEBEi0KCWNvbGxlY3RlZBgCIAMoCzIaLldvcmxk",
-            "UGFja2V0cy5Qb2ludEludGVnZXJCDAoKX3BsYXllcl9pZCKoAQoRUGxheWVy",
-            "TWFnaWNQYWNrZXQSEQoJcGxheWVyX2lkGAEgASgFEjcKBHR5cGUYAiABKA4y",
-            "KS5Xb3JsZFBhY2tldHMuUGxheWVyTWFnaWNQYWNrZXQuTWFnaWNUeXBlEg4K",
-            "BmFtb3VudBgDIAEoBRIVCg1vd25lZF9pdGVtX2lkGAQgASgJIiAKCU1hZ2lj",
-            "VHlwZRIJCgVTTUFMTBAAEggKBElURU0QASJCCgpQbGF5ZXJXb290EhYKCXBs",
-            "YXllcl9pZBgBIAEoBUgAiAEBEg4KBmFjdGl2ZRgCIAEoCEIMCgpfcGxheWVy",
-            "X2lkIhwKGkdhbWVUaWNrc1N5bmNSZXF1ZXN0UGFja2V0IksKG0dhbWVUaWNr",
-            "c1N5bmNSZXNwb25zZVBhY2tldBIZChFnYW1lX2VsYXBzZWRfdGltZRgBIAEo",
-            "AxIRCglpc19wYXVzZWQYAiABKAgiHwodUGxheWVyTGVhZGVyYm9hcmRVcGRh",
-            "dGVQYWNrZXQicgoTRnJpZW5kUmVxdWVzdFBhY2tldBISCgpyZXF1ZXN0X2lk",
-            "GAEgASgJEhIKCmFjY291bnRfaWQYAiABKAkSEAoIdXNlcm5hbWUYAyABKAkS",
-            "EAoIaW5jb21pbmcYBCABKAgSDwoHcmVtb3ZlZBgFIAEoCCJNChJGcmllbmRV",
-            "cGRhdGVQYWNrZXQSEgoKYWNjb3VudF9pZBgBIAEoCRIQCgh1c2VybmFtZRgC",
-            "IAEoCRIRCglpc19mcmllbmQYAyABKAgiLgoYR2hvc3RSZXBsYXlSZXF1ZXN0",
-            "UGFja2V0EhIKCmFjY291bnRfaWQYASABKAkihwEKEUdob3N0UmVwbGF5UGFj",
-            "a2V0EhIKCmFjY291bnRfaWQYASABKAkSEgoKdGltZV90aWNrcxgCIAEoBRIs",
-            "CgVtb3ZlcxgDIAMoCzIdLldvcmxkUGFja2V0cy5HaG9zdFJlcGxheU1vdmUS",
-            "EgoFZXJyb3IYBCABKAlIAIgBAUIICgZfZXJyb3IiSwoPR2hvc3RSZXBsYXlN",
-            "b3ZlEg0KBWRlbGF5GAEgASgDEikKBnBhY2tldBgCIAEoCzIZLldvcmxkUGFj",
-            "a2V0cy5Xb3JsZFBhY2tldCKCAwoQUGxheWVyV29ybGRTdGF0ZRISCgpjb2lu",
-            "c19nb2xkGAEgASgFEhIKCmNvaW5zX2JsdWUYAiABKAUSDgoGZGVhdGhzGAMg",
-            "ASgFEjMKD2NvbGxlY3RlZF9pdGVtcxgEIAMoCzIaLldvcmxkUGFja2V0cy5Q",
-            "b2ludEludGVnZXISFgoOaGFzX2dvbGRfY3Jvd24YBSABKAgSGAoQaGFzX3Np",
-            "bHZlcl9jcm93bhgGIAEoCBIQCghzd2l0Y2hlcxgHIAEoDBIPCgdnb2Rtb2Rl",
-            "GAggASgIEg8KB21vZG1vZGUYCSABKAgSDwoHdGVhbV9pZBgKIAEoBRIQCghj",
-            "b3VudGVycxgLIAMoBRIzCgpjaGVja3BvaW50GAwgASgLMhouV29ybGRQYWNr",
-            "ZXRzLlBvaW50SW50ZWdlckgAiAEBEjQKB2VmZmVjdHMYDSADKAsyIy5Xb3Js",
-            "ZFBhY2tldHMuUGxheWVyQWRkRWZmZWN0UGFja2V0Qg0KC19jaGVja3BvaW50",
-            "IvECChBQbGF5ZXJQcm9wZXJ0aWVzEhEKCXBsYXllcl9pZBgBIAEoBRISCgph",
-            "Y2NvdW50X2lkGAIgASgJEhAKCHVzZXJuYW1lGAMgASgJEhEKCXNtaWxleV9p",
-            "ZBgEIAEoCRIPCgdhdXJhX2lkGAUgASgJEgwKBHJvbGUYBiABKAkSEQoJaXNf",
-            "ZnJpZW5kGAcgASgIEjsKEmxhc3RNb3ZlbWVudFBhY2tldBgIIAEoCzIfLldv",
-            "cmxkUGFja2V0cy5QbGF5ZXJNb3ZlZFBhY2tldBIWCg5pc193b3JsZF9vd25l",
-            "chgJIAEoCBIqCgZyaWdodHMYCiABKAsyGi5Xb3JsZFBhY2tldHMuUGxheWVy",
-            "UmlnaHRzEjMKC3dvcmxkX3N0YXRlGAsgASgLMh4uV29ybGRQYWNrZXRzLlBs",
-            "YXllcldvcmxkU3RhdGUSFQoNdGlja3NfZWxhcHNlZBgMIAEoBRISCgphdXJh",
-            "X2NvbG9yGA0gASgNIqcBCgxQbGF5ZXJSaWdodHMSEAoIY2FuX2VkaXQYASAB",
-            "KAgSDwoHY2FuX2dvZBgCIAEoCBIaChJjYW5fdG9nZ2xlX21pbmltYXAYAyAB",
-            "KAgSIQoZY2FuX2NoYW5nZV93b3JsZF9zZXR0aW5ncxgEIAEoCBIaChJhdmFp",
-            "bGFibGVfY29tbWFuZHMYBSADKAkSGQoRY2FuX21hbmFnZV9sYWJlbHMYBiAB",
-            "KAgipgUKCVdvcmxkTWV0YRINCgV0aXRsZRgBIAEoCRINCgVwbGF5cxgCIAEo",
-            "BRINCgVvd25lchgDIAEoCRITCgtkZXNjcmlwdGlvbhgEIAEoCRISCgp2aXNp",
-            "YmlsaXR5GAUgASgJEjUKCndvcmxkX3R5cGUYBiABKA4yIS5Xb3JsZFBhY2tl",
-            "dHMuV29ybGRNZXRhLldvcmxkVHlwZRIbChNoYXNfdW5zYXZlZF9jaGFuZ2Vz",
-            "GAcgASgIEhMKC21heF9wbGF5ZXJzGAggASgFEhIKCm93bmVyX3JvbGUYCSAB",
-            "KAkSFwoPbWluaW1hcF9lbmFibGVkGAogASgIEhYKDm1pbmltYXBfc2NhbGVk",
-            "GAsgASgIEhkKEW1pbmltYXBfbWF4X3dpZHRoGAwgASgFEhoKEm1pbmltYXBf",
-            "bWF4X2hlaWdodBgNIAEoBRIfChdtaW5pbWFwX2VkZ2VfZmFkZV93aWR0aBgO",
-            "IAEoBRIbChNoYXNfc2VjcmV0X2VkaXRfa2V5GA8gASgIEg0KBXdvb3RzGBAg",
-            "ASgFEhwKFGhhc19iYWNrZ3JvdW5kX2NvbG9yGBEgASgIEhgKEGJhY2tncm91",
-            "bmRfY29sb3IYEiABKAUSFgoOaGFzX3ZvaWRfY29sb3IYEyABKAgSEgoKdm9p",
-            "ZF9jb2xvchgUIAEoBRISCgpsaWJyYXJ5X2lkGBUgASgJEhoKEmxpYnJhcnlf",
-            "ZGlmZmljdWx0eRgWIAEoBRIXCg9saWJyYXJ5X3F1YWxpdHkYFyABKAkSFgoO",
-            "bGlicmFyeV9zdGF0dXMYGCABKAkSGwoTbGlicmFyeV9jb21wbGV0aW9ucxgZ",
-            "IAEoBSIvCglXb3JsZFR5cGUSCQoFU2F2ZWQQABILCgdVbnNhdmVkEAESCgoG",
-            "TGVnYWN5EAIiXgoOT2xkQ2hhdE1lc3NhZ2USEwoLcGxheWVyX25hbWUYASAB",
-            "KAkSEwoLcGxheWVyX3JvbGUYAiABKAkSEQoJaXNfZnJpZW5kGAMgASgIEg8K",
-            "B21lc3NhZ2UYBCABKAkiJAoMUG9pbnRJbnRlZ2VyEgkKAXgYASABKAUSCQoB",
-            "eRgCIAEoBSIjCgtQb2ludERvdWJsZRIJCgF4GAEgASgBEgkKAXkYAiABKAEi",
-            "ZAoMUGxheWVyRWZmZWN0EgwKBHR5cGUYASABKAUSFQoIZHVyYXRpb24YAiAB",
-            "KAVIAIgBARIVCghzdHJlbmd0aBgDIAEoBUgBiAEBQgsKCV9kdXJhdGlvbkIL",
-            "Cglfc3RyZW5ndGgivwMKDlByb3RvVGV4dExhYmVsEg8KAmlkGAEgASgJSACI",
-            "AQESLAoIcG9zaXRpb24YAiABKAsyGi5Xb3JsZFBhY2tldHMuUG9pbnRJbnRl",
-            "Z2VyEgwKBHRleHQYAyABKAkSDQoFY29sb3IYBCABKA0SFgoJbWF4X3dpZHRo",
-            "GAUgASgCSAGIAQESDgoGc2hhZG93GAYgASgIEjMKDnRleHRfYWxpZ25tZW50",
-            "GAcgASgOMhsuV29ybGRQYWNrZXRzLlRleHRBbGlnbm1lbnQSEQoJZm9udF9z",
-            "aXplGAggASgFEhkKEWNoYXJhY3Rlcl9zcGFjaW5nGAkgASgCEhQKDGxpbmVf",
-            "c3BhY2luZxgKIAEoAhIUCgxyZW5kZXJfbGF5ZXIYCyABKAUSFAoMc2hhZG93",
-            "X2NvbG9yGAwgASgNEhcKD3NoYWRvd19vZmZzZXRfeBgNIAEoBRIXCg9zaGFk",
-            "b3dfb2Zmc2V0X3kYDiABKAUSDwoHb3V0bGluZRgPIAEoCBIVCg1vdXRsaW5l",
-            "X2NvbG9yGBAgASgNEhUKDW91dGxpbmVfd2lkdGgYESABKAVCBQoDX2lkQgwK",
-            "Cl9tYXhfd2lkdGginA4KCVByb3RvWm9uZRIKCgJpZBgBIAEoCRIMCgRuYW1l",
-            "GAIgASgJEhAKCHByaW9yaXR5GAMgASgFEgsKA2h1ZRgEIAEoBRIWCg5tZW1i",
-            "ZXJzaGlwX3JsZRgFIAEoDBIoCgZ2aXNpb24YBiABKA4yGC5Xb3JsZFBhY2tl",
-            "dHMuWm9uZVZpc2lvbhIwCg52aXNpb25fY29tYmluZRgHIAEoDjIYLldvcmxk",
-            "UGFja2V0cy5ab25lVmlzaW9uEjAKDnZpc2lvbl9vdXRzaWRlGAggASgOMhgu",
-            "V29ybGRQYWNrZXRzLlpvbmVWaXNpb24SGAoQaGFzX3Zpc2lvbl9jb2xvchgJ",
-            "IAEoCBIUCgx2aXNpb25fY29sb3IYCiABKAUSMwoNY2FtZXJhX21vZGVfeBgL",
-            "IAEoDjIcLldvcmxkUGFja2V0cy5ab25lQ2FtZXJhTW9kZRIzCg1jYW1lcmFf",
-            "bW9kZV95GAwgASgOMhwuV29ybGRQYWNrZXRzLlpvbmVDYW1lcmFNb2RlEjUK",
-            "DWNhbWVyYV90YXJnZXQYDSABKA4yHi5Xb3JsZFBhY2tldHMuWm9uZUNhbWVy",
-            "YVRhcmdldBI5Cg9jYW1lcmFfbW92ZW1lbnQYDiABKA4yIC5Xb3JsZFBhY2tl",
-            "dHMuWm9uZUNhbWVyYU1vdmVtZW50EkAKFmNhbWVyYV9mb2xsb3dfbW92ZW1l",
-            "bnQYDyABKA4yIC5Xb3JsZFBhY2tldHMuWm9uZUNhbWVyYU1vdmVtZW50EiwK",
-            "CGxpZ2h0aW5nGBAgASgOMhouV29ybGRQYWNrZXRzLlpvbmVMaWdodGluZxIT",
-            "CgtsaWdodF9jb2xvchgRIAEoBRIZChFsaWdodF9mZWF0aGVyX3RvcBgSIAEo",
-            "BRIbChNsaWdodF9mZWF0aGVyX3JpZ2h0GBMgASgFEhwKFGxpZ2h0X2ZlYXRo",
-            "ZXJfYm90dG9tGBQgASgFEhoKEmxpZ2h0X2ZlYXRoZXJfbGVmdBgVIAEoBRIY",
-            "ChBsaWdodF9tYXJnaW5fdG9wGBYgASgFEhoKEmxpZ2h0X21hcmdpbl9yaWdo",
-            "dBgXIAEoBRIbChNsaWdodF9tYXJnaW5fYm90dG9tGBggASgFEhkKEWxpZ2h0",
-            "X21hcmdpbl9sZWZ0GBkgASgFEhcKD2xpZ2h0X3Ntb290aGluZxgaIAEoBRIz",
-            "CgxwbGF5ZXJfbGlnaHQYGyABKA4yHS5Xb3JsZFBhY2tldHMuWm9uZVBsYXll",
-            "ckxpZ2h0EhsKE3BsYXllcl9saWdodF9yYWRpdXMYHCABKAUSHQoVcGxheWVy",
-            "X2xpZ2h0X3N0cmVuZ3RoGB0gASgFEhoKEnBsYXllcl9saWdodF9jb2xvchge",
-            "IAEoBRIiCgNmb2cYHyABKA4yFS5Xb3JsZFBhY2tldHMuWm9uZUZvZxIRCglm",
-            "b2dfY29sb3IYICABKAUSEwoLZm9nX29wYWNpdHkYISABKAUSEwoLZm9nX2Rl",
-            "bnNpdHkYIiABKAUSFQoNZm9nX2RpcmVjdGlvbhgjIAEoBRIRCglmb2dfc3Bl",
-            "ZWQYJCABKAUSFwoPZm9nX2ZlYXRoZXJfdG9wGCUgASgFEhkKEWZvZ19mZWF0",
-            "aGVyX3JpZ2h0GCYgASgFEhoKEmZvZ19mZWF0aGVyX2JvdHRvbRgnIAEoBRIY",
-            "ChBmb2dfZmVhdGhlcl9sZWZ0GCggASgFEhYKDmZvZ19tYXJnaW5fdG9wGCkg",
-            "ASgFEhgKEGZvZ19tYXJnaW5fcmlnaHQYKiABKAUSGQoRZm9nX21hcmdpbl9i",
-            "b3R0b20YKyABKAUSFwoPZm9nX21hcmdpbl9sZWZ0GCwgASgFEhUKDWZvZ19z",
-            "bW9vdGhpbmcYLSABKAUSMAoKZGlzdG9ydGlvbhguIAEoDjIcLldvcmxkUGFj",
-            "a2V0cy5ab25lRGlzdG9ydGlvbhIbChNkaXN0b3J0aW9uX3N0cmVuZ3RoGC8g",
-            "ASgFEhgKEGRpc3RvcnRpb25fc2NhbGUYMCABKAUSGAoQZGlzdG9ydGlvbl9z",
-            "cGVlZBgxIAEoBRIeChZkaXN0b3J0aW9uX2ZlYXRoZXJfdG9wGDIgASgFEiAK",
-            "GGRpc3RvcnRpb25fZmVhdGhlcl9yaWdodBgzIAEoBRIhChlkaXN0b3J0aW9u",
-            "X2ZlYXRoZXJfYm90dG9tGDQgASgFEh8KF2Rpc3RvcnRpb25fZmVhdGhlcl9s",
-            "ZWZ0GDUgASgFEh0KFWRpc3RvcnRpb25fbWFyZ2luX3RvcBg2IAEoBRIfChdk",
-            "aXN0b3J0aW9uX21hcmdpbl9yaWdodBg3IAEoBRIgChhkaXN0b3J0aW9uX21h",
-            "cmdpbl9ib3R0b20YOCABKAUSHgoWZGlzdG9ydGlvbl9tYXJnaW5fbGVmdBg5",
-            "IAEoBRIcChRkaXN0b3J0aW9uX3Ntb290aGluZxg6IAEoBSowCg1UZXh0QWxp",
-            "Z25tZW50EggKBExFRlQQABIKCgZDRU5URVIQARIJCgVSSUdIVBACKk4KClpv",
-            "bmVWaXNpb24SFwoTWk9ORV9WSVNJT05fSU5IRVJJVBAAEhMKD1pPTkVfVklT",
-            "SU9OX09GRhABEhIKDlpPTkVfVklTSU9OX09OEAIqZgoOWm9uZUNhbWVyYU1v",
-            "ZGUSHAoYWk9ORV9DQU1FUkFfTU9ERV9JTkhFUklUEAASGwoXWk9ORV9DQU1F",
-            "UkFfTU9ERV9GT0xMT1cQARIZChVaT05FX0NBTUVSQV9NT0RFX0xPQ0sQAipt",
-            "ChBab25lQ2FtZXJhVGFyZ2V0Eh4KGlpPTkVfQ0FNRVJBX1RBUkdFVF9JTkhF",
-            "UklUEAASHAoYWk9ORV9DQU1FUkFfVEFSR0VUX1dIT0xFEAESGwoXWk9ORV9D",
-            "QU1FUkFfVEFSR0VUX1BBUlQQAip5ChJab25lQ2FtZXJhTW92ZW1lbnQSIAoc",
-            "Wk9ORV9DQU1FUkFfTU9WRU1FTlRfSU5IRVJJVBAAEh8KG1pPTkVfQ0FNRVJB",
-            "X01PVkVNRU5UX1NNT09USBABEiAKHFpPTkVfQ0FNRVJBX01PVkVNRU5UX0lO",
-            "U1RBTlQQAipWCgxab25lTGlnaHRpbmcSGQoVWk9ORV9MSUdIVElOR19JTkhF",
-            "UklUEAASFQoRWk9ORV9MSUdIVElOR19PRkYQARIUChBaT05FX0xJR0hUSU5H",
-            "X09OEAIqQgoHWm9uZUZvZxIUChBaT05FX0ZPR19JTkhFUklUEAASEAoMWk9O",
-            "RV9GT0dfT0ZGEAESDwoLWk9ORV9GT0dfT04QAipeCg5ab25lRGlzdG9ydGlv",
-            "bhIbChdaT05FX0RJU1RPUlRJT05fSU5IRVJJVBAAEhcKE1pPTkVfRElTVE9S",
-            "VElPTl9PRkYQARIWChJaT05FX0RJU1RPUlRJT05fT04QAiplCg9ab25lUGxh",
-            "eWVyTGlnaHQSHQoZWk9ORV9QTEFZRVJfTElHSFRfSU5IRVJJVBAAEhkKFVpP",
-            "TkVfUExBWUVSX0xJR0hUX09GRhABEhgKFFpPTkVfUExBWUVSX0xJR0hUX09O",
-            "EAJCL6oCLFBpeGVsV2Fsa2VyLk5ldHdvcmtpbmcuUHJvdG9idWYuV29ybGRQ",
-            "YWNrZXRzYgZwcm90bzM="));
+            "ZXRzLlBvaW50SW50ZWdlckgBiAEBEg0KBWxheWVyGAMgASgFEhAKCGJsb2Nr",
+            "X2lkGAQgASgFEg8KB3RpY2tfaWQYBSABKAVCDAoKX3BsYXllcl9pZEILCglf",
+            "cG9zaXRpb24itQEKFVBsYXllckFkZEVmZmVjdFBhY2tldBIRCglwbGF5ZXJf",
+            "aWQYASABKAUSEQoJZWZmZWN0X2lkGAIgASgFEhUKCGR1cmF0aW9uGAMgASgF",
+            "SACIAQESFQoIc3RyZW5ndGgYBCABKAVIAYgBARIbCg5mcm9tX3BsYXllcl9p",
+            "ZBgFIAEoBUgCiAEBQgsKCV9kdXJhdGlvbkILCglfc3RyZW5ndGhCEQoPX2Zy",
+            "b21fcGxheWVyX2lkImwKGFBsYXllclJlbW92ZUVmZmVjdFBhY2tldBIRCglw",
+            "bGF5ZXJfaWQYASABKAUSEQoJZWZmZWN0X2lkGAIgASgFEhkKDHRvX3BsYXll",
+            "cl9pZBgDIAEoBUgAiAEBQg8KDV90b19wbGF5ZXJfaWQiLQoYUGxheWVyUmVz",
+            "ZXRFZmZlY3RzUGFja2V0EhEKCXBsYXllcl9pZBgBIAEoBSI3ChtQbGF5ZXJF",
+            "eGNoYW5nZUVmZmVjdHNQYWNrZXQSGAoQdGFyZ2V0X3BsYXllcl9pZBgBIAEo",
+            "BSJPChZQbGF5ZXJUZWFtVXBkYXRlUGFja2V0EhYKCXBsYXllcl9pZBgBIAEo",
+            "BUgAiAEBEg8KB3RlYW1faWQYAiABKAVCDAoKX3BsYXllcl9pZCKKAQoaUGxh",
+            "eWVyQ291bnRlcnNVcGRhdGVQYWNrZXQSFgoJcGxheWVyX2lkGAEgASgFSACI",
+            "AQESDQoFY29pbnMYAiABKAUSEgoKYmx1ZV9jb2lucxgDIAEoBRIOCgZkZWF0",
+            "aHMYBCABKAUSEwoLZnJvbV9zZXJ2ZXIYBSABKAhCDAoKX3BsYXllcl9pZCJx",
+            "Ch5QbGF5ZXJMb2NhbFN3aXRjaENoYW5nZWRQYWNrZXQSFgoJcGxheWVyX2lk",
+            "GAEgASgFSACIAQESEQoJc3dpdGNoX2lkGAIgASgFEhYKDnN3aXRjaF9lbmFi",
+            "bGVkGAMgASgIQgwKCl9wbGF5ZXJfaWQiSQocUGxheWVyTG9jYWxTd2l0Y2hS",
+            "ZXNldFBhY2tldBIRCglwbGF5ZXJfaWQYASABKAUSFgoOc3dpdGNoX2VuYWJs",
+            "ZWQYAiABKAgiXgoZUGxheWVyRGlyZWN0TWVzc2FnZVBhY2tldBIWCg5mcm9t",
+            "X3BsYXllcl9pZBgBIAEoBRIYChB0YXJnZXRfcGxheWVyX2lkGAIgASgFEg8K",
+            "B21lc3NhZ2UYAyABKAkicgobUGxheWVyU2V0Q29sbGVjdGlibGVzUGFja2V0",
+            "EhYKCXBsYXllcl9pZBgBIAEoBUgAiAEBEi0KCWNvbGxlY3RlZBgCIAMoCzIa",
+            "LldvcmxkUGFja2V0cy5Qb2ludEludGVnZXJCDAoKX3BsYXllcl9pZCKoAQoR",
+            "UGxheWVyTWFnaWNQYWNrZXQSEQoJcGxheWVyX2lkGAEgASgFEjcKBHR5cGUY",
+            "AiABKA4yKS5Xb3JsZFBhY2tldHMuUGxheWVyTWFnaWNQYWNrZXQuTWFnaWNU",
+            "eXBlEg4KBmFtb3VudBgDIAEoBRIVCg1vd25lZF9pdGVtX2lkGAQgASgJIiAK",
+            "CU1hZ2ljVHlwZRIJCgVTTUFMTBAAEggKBElURU0QASJCCgpQbGF5ZXJXb290",
+            "EhYKCXBsYXllcl9pZBgBIAEoBUgAiAEBEg4KBmFjdGl2ZRgCIAEoCEIMCgpf",
+            "cGxheWVyX2lkIkQKD1BsYXllckFma1BhY2tldBIWCglwbGF5ZXJfaWQYASAB",
+            "KAVIAIgBARILCgNhZmsYAiABKAhCDAoKX3BsYXllcl9pZCIcChpHYW1lVGlj",
+            "a3NTeW5jUmVxdWVzdFBhY2tldCJLChtHYW1lVGlja3NTeW5jUmVzcG9uc2VQ",
+            "YWNrZXQSGQoRZ2FtZV9lbGFwc2VkX3RpbWUYASABKAMSEQoJaXNfcGF1c2Vk",
+            "GAIgASgIIh8KHVBsYXllckxlYWRlcmJvYXJkVXBkYXRlUGFja2V0InIKE0Zy",
+            "aWVuZFJlcXVlc3RQYWNrZXQSEgoKcmVxdWVzdF9pZBgBIAEoCRISCgphY2Nv",
+            "dW50X2lkGAIgASgJEhAKCHVzZXJuYW1lGAMgASgJEhAKCGluY29taW5nGAQg",
+            "ASgIEg8KB3JlbW92ZWQYBSABKAgiTQoSRnJpZW5kVXBkYXRlUGFja2V0EhIK",
+            "CmFjY291bnRfaWQYASABKAkSEAoIdXNlcm5hbWUYAiABKAkSEQoJaXNfZnJp",
+            "ZW5kGAMgASgIIkQKH0NvbW1hbmRTdWdnZXN0aW9uc1JlcXVlc3RQYWNrZXQS",
+            "EgoKcmVxdWVzdF9pZBgBIAEoBRINCgVpbnB1dBgCIAEoCSKDAQoYQ29tbWFu",
+            "ZFN1Z2dlc3Rpb25zUGFja2V0EhIKCnJlcXVlc3RfaWQYASABKAUSDQoFc3Rh",
+            "cnQYAiABKAUSDgoGbGVuZ3RoGAMgASgFEjQKC3N1Z2dlc3Rpb25zGAQgAygL",
+            "Mh8uV29ybGRQYWNrZXRzLkNvbW1hbmRTdWdnZXN0aW9uIjIKEUNvbW1hbmRT",
+            "dWdnZXN0aW9uEgwKBHRleHQYASABKAkSDwoHdG9vbHRpcBgCIAEoCSIuChhH",
+            "aG9zdFJlcGxheVJlcXVlc3RQYWNrZXQSEgoKYWNjb3VudF9pZBgBIAEoCSKH",
+            "AQoRR2hvc3RSZXBsYXlQYWNrZXQSEgoKYWNjb3VudF9pZBgBIAEoCRISCgp0",
+            "aW1lX3RpY2tzGAIgASgFEiwKBW1vdmVzGAMgAygLMh0uV29ybGRQYWNrZXRz",
+            "Lkdob3N0UmVwbGF5TW92ZRISCgVlcnJvchgEIAEoCUgAiAEBQggKBl9lcnJv",
+            "ciJLCg9HaG9zdFJlcGxheU1vdmUSDQoFZGVsYXkYASABKAMSKQoGcGFja2V0",
+            "GAIgASgLMhkuV29ybGRQYWNrZXRzLldvcmxkUGFja2V0IoIDChBQbGF5ZXJX",
+            "b3JsZFN0YXRlEhIKCmNvaW5zX2dvbGQYASABKAUSEgoKY29pbnNfYmx1ZRgC",
+            "IAEoBRIOCgZkZWF0aHMYAyABKAUSMwoPY29sbGVjdGVkX2l0ZW1zGAQgAygL",
+            "MhouV29ybGRQYWNrZXRzLlBvaW50SW50ZWdlchIWCg5oYXNfZ29sZF9jcm93",
+            "bhgFIAEoCBIYChBoYXNfc2lsdmVyX2Nyb3duGAYgASgIEhAKCHN3aXRjaGVz",
+            "GAcgASgMEg8KB2dvZG1vZGUYCCABKAgSDwoHbW9kbW9kZRgJIAEoCBIPCgd0",
+            "ZWFtX2lkGAogASgFEhAKCGNvdW50ZXJzGAsgAygFEjMKCmNoZWNrcG9pbnQY",
+            "DCABKAsyGi5Xb3JsZFBhY2tldHMuUG9pbnRJbnRlZ2VySACIAQESNAoHZWZm",
+            "ZWN0cxgNIAMoCzIjLldvcmxkUGFja2V0cy5QbGF5ZXJBZGRFZmZlY3RQYWNr",
+            "ZXRCDQoLX2NoZWNrcG9pbnQigQMKEFBsYXllclByb3BlcnRpZXMSEQoJcGxh",
+            "eWVyX2lkGAEgASgFEhIKCmFjY291bnRfaWQYAiABKAkSEAoIdXNlcm5hbWUY",
+            "AyABKAkSEQoJc21pbGV5X2lkGAQgASgJEg8KB2F1cmFfaWQYBSABKAkSDAoE",
+            "cm9sZRgGIAEoCRIRCglpc19mcmllbmQYByABKAgSOwoSbGFzdE1vdmVtZW50",
+            "UGFja2V0GAggASgLMh8uV29ybGRQYWNrZXRzLlBsYXllck1vdmVkUGFja2V0",
+            "EhYKDmlzX3dvcmxkX293bmVyGAkgASgIEioKBnJpZ2h0cxgKIAEoCzIaLldv",
+            "cmxkUGFja2V0cy5QbGF5ZXJSaWdodHMSMwoLd29ybGRfc3RhdGUYCyABKAsy",
+            "Hi5Xb3JsZFBhY2tldHMuUGxheWVyV29ybGRTdGF0ZRIVCg10aWNrc19lbGFw",
+            "c2VkGAwgASgFEhIKCmF1cmFfY29sb3IYDSABKA0SDgoGaXNfYWZrGA4gASgI",
+            "ItgBCgxQbGF5ZXJSaWdodHMSEAoIY2FuX2VkaXQYASABKAgSDwoHY2FuX2dv",
+            "ZBgCIAEoCBIaChJjYW5fdG9nZ2xlX21pbmltYXAYAyABKAgSIQoZY2FuX2No",
+            "YW5nZV93b3JsZF9zZXR0aW5ncxgEIAEoCBIaChJhdmFpbGFibGVfY29tbWFu",
+            "ZHMYBSADKAkSGQoRY2FuX21hbmFnZV9sYWJlbHMYBiABKAgSLwoMY29tbWFu",
+            "ZF90cmVlGAcgASgLMhkuV29ybGRQYWNrZXRzLkNvbW1hbmRUcmVlInAKC0Nv",
+            "bW1hbmRUcmVlEigKBW5vZGVzGAEgAygLMhkuV29ybGRQYWNrZXRzLkNvbW1h",
+            "bmROb2RlEjcKDXNlbGVjdG9yX2tleXMYAiADKAsyIC5Xb3JsZFBhY2tldHMu",
+            "Q29tbWFuZFNlbGVjdG9yS2V5IjAKEkNvbW1hbmRTZWxlY3RvcktleRIMCgRu",
+            "YW1lGAEgASgJEgwKBHR5cGUYAiABKAkingIKC0NvbW1hbmROb2RlEjAKBHR5",
+            "cGUYASABKA4yIi5Xb3JsZFBhY2tldHMuQ29tbWFuZE5vZGUuTm9kZVR5cGUS",
+            "DAoEbmFtZRgCIAEoCRIQCghjaGlsZHJlbhgDIAMoBRISCgpleGVjdXRhYmxl",
+            "GAQgASgIEhUKCHJlZGlyZWN0GAUgASgFSACIAQESEwoLZGVzY3JpcHRpb24Y",
+            "BiABKAkSLwoIYXJndW1lbnQYByABKAsyHS5Xb3JsZFBhY2tldHMuQ29tbWFu",
+            "ZEFyZ3VtZW50Eg4KBmhpZGRlbhgIIAEoCCIvCghOb2RlVHlwZRIICgRST09U",
+            "EAASCwoHTElURVJBTBABEgwKCEFSR1VNRU5UEAJCCwoJX3JlZGlyZWN0IoED",
+            "Cg9Db21tYW5kQXJndW1lbnQSOAoEdHlwZRgBIAEoDjIqLldvcmxkUGFja2V0",
+            "cy5Db21tYW5kQXJndW1lbnQuQXJndW1lbnRUeXBlEhAKA21pbhgCIAEoAUgA",
+            "iAEBEhAKA21heBgDIAEoAUgBiAEBEg8KB2Nob2ljZXMYBCADKAkSFgoOY2hv",
+            "aWNlX2FsaWFzZXMYBSADKAkSEAoIbXVsdGlwbGUYBiABKAgSFwoPYWxsb3df",
+            "c2VsZWN0b3JzGAcgASgIEhoKEnNlcnZlcl9zdWdnZXN0aW9ucxgIIAEoCCKP",
+            "AQoMQXJndW1lbnRUeXBlEggKBEJPT0wQABILCgdJTlRFR0VSEAESCgoGRE9V",
+            "QkxFEAISCAoEV09SRBADEgoKBlNUUklORxAEEhEKDUdSRUVEWV9TVFJJTkcQ",
+            "BRIKCgZQTEFZRVIQBhIKCgZDSE9JQ0UQBxIOCgpDT09SRElOQVRFEAgSCwoH",
+            "Q09NTUFORBAJQgYKBF9taW5CBgoEX21heCKmBQoJV29ybGRNZXRhEg0KBXRp",
+            "dGxlGAEgASgJEg0KBXBsYXlzGAIgASgFEg0KBW93bmVyGAMgASgJEhMKC2Rl",
+            "c2NyaXB0aW9uGAQgASgJEhIKCnZpc2liaWxpdHkYBSABKAkSNQoKd29ybGRf",
+            "dHlwZRgGIAEoDjIhLldvcmxkUGFja2V0cy5Xb3JsZE1ldGEuV29ybGRUeXBl",
+            "EhsKE2hhc191bnNhdmVkX2NoYW5nZXMYByABKAgSEwoLbWF4X3BsYXllcnMY",
+            "CCABKAUSEgoKb3duZXJfcm9sZRgJIAEoCRIXCg9taW5pbWFwX2VuYWJsZWQY",
+            "CiABKAgSFgoObWluaW1hcF9zY2FsZWQYCyABKAgSGQoRbWluaW1hcF9tYXhf",
+            "d2lkdGgYDCABKAUSGgoSbWluaW1hcF9tYXhfaGVpZ2h0GA0gASgFEh8KF21p",
+            "bmltYXBfZWRnZV9mYWRlX3dpZHRoGA4gASgFEhsKE2hhc19zZWNyZXRfZWRp",
+            "dF9rZXkYDyABKAgSDQoFd29vdHMYECABKAUSHAoUaGFzX2JhY2tncm91bmRf",
+            "Y29sb3IYESABKAgSGAoQYmFja2dyb3VuZF9jb2xvchgSIAEoBRIWCg5oYXNf",
+            "dm9pZF9jb2xvchgTIAEoCBISCgp2b2lkX2NvbG9yGBQgASgFEhIKCmxpYnJh",
+            "cnlfaWQYFSABKAkSGgoSbGlicmFyeV9kaWZmaWN1bHR5GBYgASgFEhcKD2xp",
+            "YnJhcnlfcXVhbGl0eRgXIAEoCRIWCg5saWJyYXJ5X3N0YXR1cxgYIAEoCRIb",
+            "ChNsaWJyYXJ5X2NvbXBsZXRpb25zGBkgASgFIi8KCVdvcmxkVHlwZRIJCgVT",
+            "YXZlZBAAEgsKB1Vuc2F2ZWQQARIKCgZMZWdhY3kQAiJeCg5PbGRDaGF0TWVz",
+            "c2FnZRITCgtwbGF5ZXJfbmFtZRgBIAEoCRITCgtwbGF5ZXJfcm9sZRgCIAEo",
+            "CRIRCglpc19mcmllbmQYAyABKAgSDwoHbWVzc2FnZRgEIAEoCSIkCgxQb2lu",
+            "dEludGVnZXISCQoBeBgBIAEoBRIJCgF5GAIgASgFIiMKC1BvaW50RG91Ymxl",
+            "EgkKAXgYASABKAESCQoBeRgCIAEoASJkCgxQbGF5ZXJFZmZlY3QSDAoEdHlw",
+            "ZRgBIAEoBRIVCghkdXJhdGlvbhgCIAEoBUgAiAEBEhUKCHN0cmVuZ3RoGAMg",
+            "ASgFSAGIAQFCCwoJX2R1cmF0aW9uQgsKCV9zdHJlbmd0aCK/AwoOUHJvdG9U",
+            "ZXh0TGFiZWwSDwoCaWQYASABKAlIAIgBARIsCghwb3NpdGlvbhgCIAEoCzIa",
+            "LldvcmxkUGFja2V0cy5Qb2ludEludGVnZXISDAoEdGV4dBgDIAEoCRINCgVj",
+            "b2xvchgEIAEoDRIWCgltYXhfd2lkdGgYBSABKAJIAYgBARIOCgZzaGFkb3cY",
+            "BiABKAgSMwoOdGV4dF9hbGlnbm1lbnQYByABKA4yGy5Xb3JsZFBhY2tldHMu",
+            "VGV4dEFsaWdubWVudBIRCglmb250X3NpemUYCCABKAUSGQoRY2hhcmFjdGVy",
+            "X3NwYWNpbmcYCSABKAISFAoMbGluZV9zcGFjaW5nGAogASgCEhQKDHJlbmRl",
+            "cl9sYXllchgLIAEoBRIUCgxzaGFkb3dfY29sb3IYDCABKA0SFwoPc2hhZG93",
+            "X29mZnNldF94GA0gASgFEhcKD3NoYWRvd19vZmZzZXRfeRgOIAEoBRIPCgdv",
+            "dXRsaW5lGA8gASgIEhUKDW91dGxpbmVfY29sb3IYECABKA0SFQoNb3V0bGlu",
+            "ZV93aWR0aBgRIAEoBUIFCgNfaWRCDAoKX21heF93aWR0aCKcDgoJUHJvdG9a",
+            "b25lEgoKAmlkGAEgASgJEgwKBG5hbWUYAiABKAkSEAoIcHJpb3JpdHkYAyAB",
+            "KAUSCwoDaHVlGAQgASgFEhYKDm1lbWJlcnNoaXBfcmxlGAUgASgMEigKBnZp",
+            "c2lvbhgGIAEoDjIYLldvcmxkUGFja2V0cy5ab25lVmlzaW9uEjAKDnZpc2lv",
+            "bl9jb21iaW5lGAcgASgOMhguV29ybGRQYWNrZXRzLlpvbmVWaXNpb24SMAoO",
+            "dmlzaW9uX291dHNpZGUYCCABKA4yGC5Xb3JsZFBhY2tldHMuWm9uZVZpc2lv",
+            "bhIYChBoYXNfdmlzaW9uX2NvbG9yGAkgASgIEhQKDHZpc2lvbl9jb2xvchgK",
+            "IAEoBRIzCg1jYW1lcmFfbW9kZV94GAsgASgOMhwuV29ybGRQYWNrZXRzLlpv",
+            "bmVDYW1lcmFNb2RlEjMKDWNhbWVyYV9tb2RlX3kYDCABKA4yHC5Xb3JsZFBh",
+            "Y2tldHMuWm9uZUNhbWVyYU1vZGUSNQoNY2FtZXJhX3RhcmdldBgNIAEoDjIe",
+            "LldvcmxkUGFja2V0cy5ab25lQ2FtZXJhVGFyZ2V0EjkKD2NhbWVyYV9tb3Zl",
+            "bWVudBgOIAEoDjIgLldvcmxkUGFja2V0cy5ab25lQ2FtZXJhTW92ZW1lbnQS",
+            "QAoWY2FtZXJhX2ZvbGxvd19tb3ZlbWVudBgPIAEoDjIgLldvcmxkUGFja2V0",
+            "cy5ab25lQ2FtZXJhTW92ZW1lbnQSLAoIbGlnaHRpbmcYECABKA4yGi5Xb3Js",
+            "ZFBhY2tldHMuWm9uZUxpZ2h0aW5nEhMKC2xpZ2h0X2NvbG9yGBEgASgFEhkK",
+            "EWxpZ2h0X2ZlYXRoZXJfdG9wGBIgASgFEhsKE2xpZ2h0X2ZlYXRoZXJfcmln",
+            "aHQYEyABKAUSHAoUbGlnaHRfZmVhdGhlcl9ib3R0b20YFCABKAUSGgoSbGln",
+            "aHRfZmVhdGhlcl9sZWZ0GBUgASgFEhgKEGxpZ2h0X21hcmdpbl90b3AYFiAB",
+            "KAUSGgoSbGlnaHRfbWFyZ2luX3JpZ2h0GBcgASgFEhsKE2xpZ2h0X21hcmdp",
+            "bl9ib3R0b20YGCABKAUSGQoRbGlnaHRfbWFyZ2luX2xlZnQYGSABKAUSFwoP",
+            "bGlnaHRfc21vb3RoaW5nGBogASgFEjMKDHBsYXllcl9saWdodBgbIAEoDjId",
+            "LldvcmxkUGFja2V0cy5ab25lUGxheWVyTGlnaHQSGwoTcGxheWVyX2xpZ2h0",
+            "X3JhZGl1cxgcIAEoBRIdChVwbGF5ZXJfbGlnaHRfc3RyZW5ndGgYHSABKAUS",
+            "GgoScGxheWVyX2xpZ2h0X2NvbG9yGB4gASgFEiIKA2ZvZxgfIAEoDjIVLldv",
+            "cmxkUGFja2V0cy5ab25lRm9nEhEKCWZvZ19jb2xvchggIAEoBRITCgtmb2df",
+            "b3BhY2l0eRghIAEoBRITCgtmb2dfZGVuc2l0eRgiIAEoBRIVCg1mb2dfZGly",
+            "ZWN0aW9uGCMgASgFEhEKCWZvZ19zcGVlZBgkIAEoBRIXCg9mb2dfZmVhdGhl",
+            "cl90b3AYJSABKAUSGQoRZm9nX2ZlYXRoZXJfcmlnaHQYJiABKAUSGgoSZm9n",
+            "X2ZlYXRoZXJfYm90dG9tGCcgASgFEhgKEGZvZ19mZWF0aGVyX2xlZnQYKCAB",
+            "KAUSFgoOZm9nX21hcmdpbl90b3AYKSABKAUSGAoQZm9nX21hcmdpbl9yaWdo",
+            "dBgqIAEoBRIZChFmb2dfbWFyZ2luX2JvdHRvbRgrIAEoBRIXCg9mb2dfbWFy",
+            "Z2luX2xlZnQYLCABKAUSFQoNZm9nX3Ntb290aGluZxgtIAEoBRIwCgpkaXN0",
+            "b3J0aW9uGC4gASgOMhwuV29ybGRQYWNrZXRzLlpvbmVEaXN0b3J0aW9uEhsK",
+            "E2Rpc3RvcnRpb25fc3RyZW5ndGgYLyABKAUSGAoQZGlzdG9ydGlvbl9zY2Fs",
+            "ZRgwIAEoBRIYChBkaXN0b3J0aW9uX3NwZWVkGDEgASgFEh4KFmRpc3RvcnRp",
+            "b25fZmVhdGhlcl90b3AYMiABKAUSIAoYZGlzdG9ydGlvbl9mZWF0aGVyX3Jp",
+            "Z2h0GDMgASgFEiEKGWRpc3RvcnRpb25fZmVhdGhlcl9ib3R0b20YNCABKAUS",
+            "HwoXZGlzdG9ydGlvbl9mZWF0aGVyX2xlZnQYNSABKAUSHQoVZGlzdG9ydGlv",
+            "bl9tYXJnaW5fdG9wGDYgASgFEh8KF2Rpc3RvcnRpb25fbWFyZ2luX3JpZ2h0",
+            "GDcgASgFEiAKGGRpc3RvcnRpb25fbWFyZ2luX2JvdHRvbRg4IAEoBRIeChZk",
+            "aXN0b3J0aW9uX21hcmdpbl9sZWZ0GDkgASgFEhwKFGRpc3RvcnRpb25fc21v",
+            "b3RoaW5nGDogASgFKjAKDVRleHRBbGlnbm1lbnQSCAoETEVGVBAAEgoKBkNF",
+            "TlRFUhABEgkKBVJJR0hUEAIqTgoKWm9uZVZpc2lvbhIXChNaT05FX1ZJU0lP",
+            "Tl9JTkhFUklUEAASEwoPWk9ORV9WSVNJT05fT0ZGEAESEgoOWk9ORV9WSVNJ",
+            "T05fT04QAipmCg5ab25lQ2FtZXJhTW9kZRIcChhaT05FX0NBTUVSQV9NT0RF",
+            "X0lOSEVSSVQQABIbChdaT05FX0NBTUVSQV9NT0RFX0ZPTExPVxABEhkKFVpP",
+            "TkVfQ0FNRVJBX01PREVfTE9DSxACKm0KEFpvbmVDYW1lcmFUYXJnZXQSHgoa",
+            "Wk9ORV9DQU1FUkFfVEFSR0VUX0lOSEVSSVQQABIcChhaT05FX0NBTUVSQV9U",
+            "QVJHRVRfV0hPTEUQARIbChdaT05FX0NBTUVSQV9UQVJHRVRfUEFSVBACKnkK",
+            "ElpvbmVDYW1lcmFNb3ZlbWVudBIgChxaT05FX0NBTUVSQV9NT1ZFTUVOVF9J",
+            "TkhFUklUEAASHwobWk9ORV9DQU1FUkFfTU9WRU1FTlRfU01PT1RIEAESIAoc",
+            "Wk9ORV9DQU1FUkFfTU9WRU1FTlRfSU5TVEFOVBACKlYKDFpvbmVMaWdodGlu",
+            "ZxIZChVaT05FX0xJR0hUSU5HX0lOSEVSSVQQABIVChFaT05FX0xJR0hUSU5H",
+            "X09GRhABEhQKEFpPTkVfTElHSFRJTkdfT04QAipCCgdab25lRm9nEhQKEFpP",
+            "TkVfRk9HX0lOSEVSSVQQABIQCgxaT05FX0ZPR19PRkYQARIPCgtaT05FX0ZP",
+            "R19PThACKl4KDlpvbmVEaXN0b3J0aW9uEhsKF1pPTkVfRElTVE9SVElPTl9J",
+            "TkhFUklUEAASFwoTWk9ORV9ESVNUT1JUSU9OX09GRhABEhYKElpPTkVfRElT",
+            "VE9SVElPTl9PThACKmUKD1pvbmVQbGF5ZXJMaWdodBIdChlaT05FX1BMQVlF",
+            "Ul9MSUdIVF9JTkhFUklUEAASGQoVWk9ORV9QTEFZRVJfTElHSFRfT0ZGEAES",
+            "GAoUWk9ORV9QTEFZRVJfTElHSFRfT04QAkIvqgIsUGl4ZWxXYWxrZXIuTmV0",
+            "d29ya2luZy5Qcm90b2J1Zi5Xb3JsZFBhY2tldHNiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.TextAlignment), typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.ZoneVision), typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.ZoneCameraMode), typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.ZoneCameraTarget), typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.ZoneCameraMovement), typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.ZoneLighting), typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.ZoneFog), typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.ZoneDistortion), typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.ZonePlayerLight), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.WorldPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.WorldPacket.Parser, new[]{ "Ping", "PlayerInitPacket", "PlayerInitReceived", "PlayerJoinedPacket", "PlayerLeftPacket", "PlayerChatPacket", "PlayerUpdateRightsPacket", "PlayerMovedPacket", "PlayerSmileyPacket", "PlayerAuraPacket", "PlayerGodModePacket", "PlayerModModePacket", "PlayerEnterSecretEditKeyPacket", "PlayerRespawnPacket", "PlayerResetPacket", "PlayerTouchBlockPacket", "PlayerAddEffectPacket", "PlayerRemoveEffectPacket", "PlayerResetEffectsPacket", "PlayerTeamUpdatePacket", "PlayerCountersUpdatePacket", "PlayerLocalSwitchChangedPacket", "PlayerLocalSwitchResetPacket", "PlayerDirectMessagePacket", "PlayerExchangeEffectsPacket", "PlayerTeleportedPacket", "PlayerMagicPacket", "GameTicksSyncRequestPacket", "GameTicksSyncResponsePacket", "PlayerLeaderboardUpdatePacket", "FriendRequestPacket", "FriendUpdatePacket", "GhostReplayRequestPacket", "GhostReplayPacket", "WorldReloadedPacket", "WorldClearedPacket", "WorldMetaUpdatePacket", "WorldBlockPlacedPacket", "WorldBlockFilledPacket", "WorldLabelUpsertRequestPacket", "WorldLabelDeleteRequestPacket", "WorldLabelUpsertPacket", "WorldLabelDeletePacket", "WorldVerifyPacket", "WorldResizePacket", "WorldZoneUpsertRequestPacket", "WorldZoneUpsertPacket", "WorldZoneDeleteRequestPacket", "WorldZoneDeletePacket", "WorldZoneAreaEditRequestPacket", "WorldZoneAreaEditPacket", "WorldZoneReorderRequestPacket", "WorldZoneReorderPacket", "WorldAreaPasteRequestPacket", "OldChatMessagesPacket", "SystemMessagePacket", "GlobalSwitchChangedPacket", "GlobalSwitchResetPacket", "WorldActionUpdatePacket", "ChangeSecretEditKeyPacket", "PlayerSpectatePacket", "PlayerCounterTransactionPacket", "PlayerSetCollectiblesPacket", "PlayerWoot" }, new[]{ "Packet" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.WorldPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.WorldPacket.Parser, new[]{ "Ping", "PlayerInitPacket", "PlayerInitReceived", "PlayerJoinedPacket", "PlayerLeftPacket", "PlayerChatPacket", "PlayerUpdateRightsPacket", "PlayerMovedPacket", "PlayerSmileyPacket", "PlayerAuraPacket", "PlayerGodModePacket", "PlayerModModePacket", "PlayerEnterSecretEditKeyPacket", "PlayerRespawnPacket", "PlayerResetPacket", "PlayerTouchBlockPacket", "PlayerAddEffectPacket", "PlayerRemoveEffectPacket", "PlayerResetEffectsPacket", "PlayerTeamUpdatePacket", "PlayerCountersUpdatePacket", "PlayerLocalSwitchChangedPacket", "PlayerLocalSwitchResetPacket", "PlayerDirectMessagePacket", "PlayerExchangeEffectsPacket", "PlayerTeleportedPacket", "PlayerMagicPacket", "GameTicksSyncRequestPacket", "GameTicksSyncResponsePacket", "PlayerLeaderboardUpdatePacket", "PlayerAfkPacket", "FriendRequestPacket", "FriendUpdatePacket", "GhostReplayRequestPacket", "GhostReplayPacket", "CommandSuggestionsRequestPacket", "CommandSuggestionsPacket", "WorldReloadedPacket", "WorldClearedPacket", "WorldMetaUpdatePacket", "WorldBlockPlacedPacket", "WorldBlockFilledPacket", "WorldLabelUpsertRequestPacket", "WorldLabelDeleteRequestPacket", "WorldLabelUpsertPacket", "WorldLabelDeletePacket", "WorldVerifyPacket", "WorldResizePacket", "WorldZoneUpsertRequestPacket", "WorldZoneUpsertPacket", "WorldZoneDeleteRequestPacket", "WorldZoneDeletePacket", "WorldZoneAreaEditRequestPacket", "WorldZoneAreaEditPacket", "WorldZoneReorderRequestPacket", "WorldZoneReorderPacket", "WorldAreaPasteRequestPacket", "OldChatMessagesPacket", "SystemMessagePacket", "GlobalSwitchChangedPacket", "GlobalSwitchResetPacket", "WorldActionUpdatePacket", "ChangeSecretEditKeyPacket", "PlayerSpectatePacket", "PlayerCounterTransactionPacket", "PlayerSetCollectiblesPacket", "PlayerWoot" }, new[]{ "Packet" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.Ping), global::PixelWalker.Networking.Protobuf.WorldPackets.Ping.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.GlobalSwitchChangedPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.GlobalSwitchChangedPacket.Parser, new[]{ "PlayerId", "SwitchId", "SwitchEnabled" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.GlobalSwitchResetPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.GlobalSwitchResetPacket.Parser, new[]{ "PlayerId", "SwitchEnabled" }, null, null, null, null),
@@ -472,17 +504,25 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerSetCollectiblesPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerSetCollectiblesPacket.Parser, new[]{ "PlayerId", "Collected" }, new[]{ "PlayerId" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerMagicPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerMagicPacket.Parser, new[]{ "PlayerId", "Type", "Amount", "OwnedItemId" }, null, new[]{ typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerMagicPacket.Types.MagicType) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerWoot), global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerWoot.Parser, new[]{ "PlayerId", "Active" }, new[]{ "PlayerId" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerAfkPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerAfkPacket.Parser, new[]{ "PlayerId", "Afk" }, new[]{ "PlayerId" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.GameTicksSyncRequestPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.GameTicksSyncRequestPacket.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.GameTicksSyncResponsePacket), global::PixelWalker.Networking.Protobuf.WorldPackets.GameTicksSyncResponsePacket.Parser, new[]{ "GameElapsedTime", "IsPaused" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerLeaderboardUpdatePacket), global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerLeaderboardUpdatePacket.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.FriendRequestPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.FriendRequestPacket.Parser, new[]{ "RequestId", "AccountId", "Username", "Incoming", "Removed" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.FriendUpdatePacket), global::PixelWalker.Networking.Protobuf.WorldPackets.FriendUpdatePacket.Parser, new[]{ "AccountId", "Username", "IsFriend" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsRequestPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsRequestPacket.Parser, new[]{ "RequestId", "Input" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsPacket.Parser, new[]{ "RequestId", "Start", "Length", "Suggestions" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestion), global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestion.Parser, new[]{ "Text", "Tooltip" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.GhostReplayRequestPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.GhostReplayRequestPacket.Parser, new[]{ "AccountId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.GhostReplayPacket), global::PixelWalker.Networking.Protobuf.WorldPackets.GhostReplayPacket.Parser, new[]{ "AccountId", "TimeTicks", "Moves", "Error" }, new[]{ "Error" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.GhostReplayMove), global::PixelWalker.Networking.Protobuf.WorldPackets.GhostReplayMove.Parser, new[]{ "Delay", "Packet" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerWorldState), global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerWorldState.Parser, new[]{ "CoinsGold", "CoinsBlue", "Deaths", "CollectedItems", "HasGoldCrown", "HasSilverCrown", "Switches", "Godmode", "Modmode", "TeamId", "Counters", "Checkpoint", "Effects" }, new[]{ "Checkpoint" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerProperties), global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerProperties.Parser, new[]{ "PlayerId", "AccountId", "Username", "SmileyId", "AuraId", "Role", "IsFriend", "LastMovementPacket", "IsWorldOwner", "Rights", "WorldState", "TicksElapsed", "AuraColor" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerRights), global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerRights.Parser, new[]{ "CanEdit", "CanGod", "CanToggleMinimap", "CanChangeWorldSettings", "AvailableCommands", "CanManageLabels" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerProperties), global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerProperties.Parser, new[]{ "PlayerId", "AccountId", "Username", "SmileyId", "AuraId", "Role", "IsFriend", "LastMovementPacket", "IsWorldOwner", "Rights", "WorldState", "TicksElapsed", "AuraColor", "IsAfk" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerRights), global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerRights.Parser, new[]{ "CanEdit", "CanGod", "CanToggleMinimap", "CanChangeWorldSettings", "AvailableCommands", "CanManageLabels", "CommandTree" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.CommandTree), global::PixelWalker.Networking.Protobuf.WorldPackets.CommandTree.Parser, new[]{ "Nodes", "SelectorKeys" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSelectorKey), global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSelectorKey.Parser, new[]{ "Name", "Type" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode), global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Parser, new[]{ "Type", "Name", "Children", "Executable", "Redirect", "Description", "Argument", "Hidden" }, new[]{ "Redirect" }, new[]{ typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument), global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Parser, new[]{ "Type", "Min", "Max", "Choices", "ChoiceAliases", "Multiple", "AllowSelectors", "ServerSuggestions" }, new[]{ "Min", "Max" }, new[]{ typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.WorldMeta), global::PixelWalker.Networking.Protobuf.WorldPackets.WorldMeta.Parser, new[]{ "Title", "Plays", "Owner", "Description", "Visibility", "WorldType", "HasUnsavedChanges", "MaxPlayers", "OwnerRole", "MinimapEnabled", "MinimapScaled", "MinimapMaxWidth", "MinimapMaxHeight", "MinimapEdgeFadeWidth", "HasSecretEditKey", "Woots", "HasBackgroundColor", "BackgroundColor", "HasVoidColor", "VoidColor", "LibraryId", "LibraryDifficulty", "LibraryQuality", "LibraryStatus", "LibraryCompletions" }, null, new[]{ typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.WorldMeta.Types.WorldType) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.OldChatMessage), global::PixelWalker.Networking.Protobuf.WorldPackets.OldChatMessage.Parser, new[]{ "PlayerName", "PlayerRole", "IsFriend", "Message" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::PixelWalker.Networking.Protobuf.WorldPackets.PointInteger), global::PixelWalker.Networking.Protobuf.WorldPackets.PointInteger.Parser, new[]{ "X", "Y" }, null, null, null, null),
@@ -688,6 +728,9 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
         case PacketOneofCase.PlayerLeaderboardUpdatePacket:
           PlayerLeaderboardUpdatePacket = other.PlayerLeaderboardUpdatePacket.Clone();
           break;
+        case PacketOneofCase.PlayerAfkPacket:
+          PlayerAfkPacket = other.PlayerAfkPacket.Clone();
+          break;
         case PacketOneofCase.FriendRequestPacket:
           FriendRequestPacket = other.FriendRequestPacket.Clone();
           break;
@@ -699,6 +742,12 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
           break;
         case PacketOneofCase.GhostReplayPacket:
           GhostReplayPacket = other.GhostReplayPacket.Clone();
+          break;
+        case PacketOneofCase.CommandSuggestionsRequestPacket:
+          CommandSuggestionsRequestPacket = other.CommandSuggestionsRequestPacket.Clone();
+          break;
+        case PacketOneofCase.CommandSuggestionsPacket:
+          CommandSuggestionsPacket = other.CommandSuggestionsPacket.Clone();
           break;
         case PacketOneofCase.WorldReloadedPacket:
           WorldReloadedPacket = other.WorldReloadedPacket.Clone();
@@ -1170,6 +1219,18 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       }
     }
 
+    /// <summary>Field number for the "player_afk_packet" field.</summary>
+    public const int PlayerAfkPacketFieldNumber = 66;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerAfkPacket PlayerAfkPacket {
+      get { return packetCase_ == PacketOneofCase.PlayerAfkPacket ? (global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerAfkPacket) packet_ : null; }
+      set {
+        packet_ = value;
+        packetCase_ = value == null ? PacketOneofCase.None : PacketOneofCase.PlayerAfkPacket;
+      }
+    }
+
     /// <summary>Field number for the "friend_request_packet" field.</summary>
     public const int FriendRequestPacketFieldNumber = 62;
     /// <summary>
@@ -1221,6 +1282,33 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       set {
         packet_ = value;
         packetCase_ = value == null ? PacketOneofCase.None : PacketOneofCase.GhostReplayPacket;
+      }
+    }
+
+    /// <summary>Field number for the "command_suggestions_request_packet" field.</summary>
+    public const int CommandSuggestionsRequestPacketFieldNumber = 67;
+    /// <summary>
+    /// Command packets - Suggestions for arguments the client can't complete on its own 
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsRequestPacket CommandSuggestionsRequestPacket {
+      get { return packetCase_ == PacketOneofCase.CommandSuggestionsRequestPacket ? (global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsRequestPacket) packet_ : null; }
+      set {
+        packet_ = value;
+        packetCase_ = value == null ? PacketOneofCase.None : PacketOneofCase.CommandSuggestionsRequestPacket;
+      }
+    }
+
+    /// <summary>Field number for the "command_suggestions_packet" field.</summary>
+    public const int CommandSuggestionsPacketFieldNumber = 68;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsPacket CommandSuggestionsPacket {
+      get { return packetCase_ == PacketOneofCase.CommandSuggestionsPacket ? (global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsPacket) packet_ : null; }
+      set {
+        packet_ = value;
+        packetCase_ = value == null ? PacketOneofCase.None : PacketOneofCase.CommandSuggestionsPacket;
       }
     }
 
@@ -1630,10 +1718,13 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       GameTicksSyncRequestPacket = 42,
       GameTicksSyncResponsePacket = 43,
       PlayerLeaderboardUpdatePacket = 60,
+      PlayerAfkPacket = 66,
       FriendRequestPacket = 62,
       FriendUpdatePacket = 63,
       GhostReplayRequestPacket = 64,
       GhostReplayPacket = 65,
+      CommandSuggestionsRequestPacket = 67,
+      CommandSuggestionsPacket = 68,
       WorldReloadedPacket = 26,
       WorldClearedPacket = 27,
       WorldMetaUpdatePacket = 28,
@@ -1724,10 +1815,13 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       if (!object.Equals(GameTicksSyncRequestPacket, other.GameTicksSyncRequestPacket)) return false;
       if (!object.Equals(GameTicksSyncResponsePacket, other.GameTicksSyncResponsePacket)) return false;
       if (!object.Equals(PlayerLeaderboardUpdatePacket, other.PlayerLeaderboardUpdatePacket)) return false;
+      if (!object.Equals(PlayerAfkPacket, other.PlayerAfkPacket)) return false;
       if (!object.Equals(FriendRequestPacket, other.FriendRequestPacket)) return false;
       if (!object.Equals(FriendUpdatePacket, other.FriendUpdatePacket)) return false;
       if (!object.Equals(GhostReplayRequestPacket, other.GhostReplayRequestPacket)) return false;
       if (!object.Equals(GhostReplayPacket, other.GhostReplayPacket)) return false;
+      if (!object.Equals(CommandSuggestionsRequestPacket, other.CommandSuggestionsRequestPacket)) return false;
+      if (!object.Equals(CommandSuggestionsPacket, other.CommandSuggestionsPacket)) return false;
       if (!object.Equals(WorldReloadedPacket, other.WorldReloadedPacket)) return false;
       if (!object.Equals(WorldClearedPacket, other.WorldClearedPacket)) return false;
       if (!object.Equals(WorldMetaUpdatePacket, other.WorldMetaUpdatePacket)) return false;
@@ -1796,10 +1890,13 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       if (packetCase_ == PacketOneofCase.GameTicksSyncRequestPacket) hash ^= GameTicksSyncRequestPacket.GetHashCode();
       if (packetCase_ == PacketOneofCase.GameTicksSyncResponsePacket) hash ^= GameTicksSyncResponsePacket.GetHashCode();
       if (packetCase_ == PacketOneofCase.PlayerLeaderboardUpdatePacket) hash ^= PlayerLeaderboardUpdatePacket.GetHashCode();
+      if (packetCase_ == PacketOneofCase.PlayerAfkPacket) hash ^= PlayerAfkPacket.GetHashCode();
       if (packetCase_ == PacketOneofCase.FriendRequestPacket) hash ^= FriendRequestPacket.GetHashCode();
       if (packetCase_ == PacketOneofCase.FriendUpdatePacket) hash ^= FriendUpdatePacket.GetHashCode();
       if (packetCase_ == PacketOneofCase.GhostReplayRequestPacket) hash ^= GhostReplayRequestPacket.GetHashCode();
       if (packetCase_ == PacketOneofCase.GhostReplayPacket) hash ^= GhostReplayPacket.GetHashCode();
+      if (packetCase_ == PacketOneofCase.CommandSuggestionsRequestPacket) hash ^= CommandSuggestionsRequestPacket.GetHashCode();
+      if (packetCase_ == PacketOneofCase.CommandSuggestionsPacket) hash ^= CommandSuggestionsPacket.GetHashCode();
       if (packetCase_ == PacketOneofCase.WorldReloadedPacket) hash ^= WorldReloadedPacket.GetHashCode();
       if (packetCase_ == PacketOneofCase.WorldClearedPacket) hash ^= WorldClearedPacket.GetHashCode();
       if (packetCase_ == PacketOneofCase.WorldMetaUpdatePacket) hash ^= WorldMetaUpdatePacket.GetHashCode();
@@ -2105,6 +2202,18 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
         output.WriteRawTag(138, 4);
         output.WriteMessage(GhostReplayPacket);
       }
+      if (packetCase_ == PacketOneofCase.PlayerAfkPacket) {
+        output.WriteRawTag(146, 4);
+        output.WriteMessage(PlayerAfkPacket);
+      }
+      if (packetCase_ == PacketOneofCase.CommandSuggestionsRequestPacket) {
+        output.WriteRawTag(154, 4);
+        output.WriteMessage(CommandSuggestionsRequestPacket);
+      }
+      if (packetCase_ == PacketOneofCase.CommandSuggestionsPacket) {
+        output.WriteRawTag(162, 4);
+        output.WriteMessage(CommandSuggestionsPacket);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2371,6 +2480,18 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
         output.WriteRawTag(138, 4);
         output.WriteMessage(GhostReplayPacket);
       }
+      if (packetCase_ == PacketOneofCase.PlayerAfkPacket) {
+        output.WriteRawTag(146, 4);
+        output.WriteMessage(PlayerAfkPacket);
+      }
+      if (packetCase_ == PacketOneofCase.CommandSuggestionsRequestPacket) {
+        output.WriteRawTag(154, 4);
+        output.WriteMessage(CommandSuggestionsRequestPacket);
+      }
+      if (packetCase_ == PacketOneofCase.CommandSuggestionsPacket) {
+        output.WriteRawTag(162, 4);
+        output.WriteMessage(CommandSuggestionsPacket);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2471,6 +2592,9 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       if (packetCase_ == PacketOneofCase.PlayerLeaderboardUpdatePacket) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(PlayerLeaderboardUpdatePacket);
       }
+      if (packetCase_ == PacketOneofCase.PlayerAfkPacket) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(PlayerAfkPacket);
+      }
       if (packetCase_ == PacketOneofCase.FriendRequestPacket) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(FriendRequestPacket);
       }
@@ -2482,6 +2606,12 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       }
       if (packetCase_ == PacketOneofCase.GhostReplayPacket) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(GhostReplayPacket);
+      }
+      if (packetCase_ == PacketOneofCase.CommandSuggestionsRequestPacket) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(CommandSuggestionsRequestPacket);
+      }
+      if (packetCase_ == PacketOneofCase.CommandSuggestionsPacket) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(CommandSuggestionsPacket);
       }
       if (packetCase_ == PacketOneofCase.WorldReloadedPacket) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(WorldReloadedPacket);
@@ -2766,6 +2896,12 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
           }
           PlayerLeaderboardUpdatePacket.MergeFrom(other.PlayerLeaderboardUpdatePacket);
           break;
+        case PacketOneofCase.PlayerAfkPacket:
+          if (PlayerAfkPacket == null) {
+            PlayerAfkPacket = new global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerAfkPacket();
+          }
+          PlayerAfkPacket.MergeFrom(other.PlayerAfkPacket);
+          break;
         case PacketOneofCase.FriendRequestPacket:
           if (FriendRequestPacket == null) {
             FriendRequestPacket = new global::PixelWalker.Networking.Protobuf.WorldPackets.FriendRequestPacket();
@@ -2789,6 +2925,18 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
             GhostReplayPacket = new global::PixelWalker.Networking.Protobuf.WorldPackets.GhostReplayPacket();
           }
           GhostReplayPacket.MergeFrom(other.GhostReplayPacket);
+          break;
+        case PacketOneofCase.CommandSuggestionsRequestPacket:
+          if (CommandSuggestionsRequestPacket == null) {
+            CommandSuggestionsRequestPacket = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsRequestPacket();
+          }
+          CommandSuggestionsRequestPacket.MergeFrom(other.CommandSuggestionsRequestPacket);
+          break;
+        case PacketOneofCase.CommandSuggestionsPacket:
+          if (CommandSuggestionsPacket == null) {
+            CommandSuggestionsPacket = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsPacket();
+          }
+          CommandSuggestionsPacket.MergeFrom(other.CommandSuggestionsPacket);
           break;
         case PacketOneofCase.WorldReloadedPacket:
           if (WorldReloadedPacket == null) {
@@ -3567,6 +3715,33 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
             GhostReplayPacket = subBuilder;
             break;
           }
+          case 530: {
+            global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerAfkPacket subBuilder = new global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerAfkPacket();
+            if (packetCase_ == PacketOneofCase.PlayerAfkPacket) {
+              subBuilder.MergeFrom(PlayerAfkPacket);
+            }
+            input.ReadMessage(subBuilder);
+            PlayerAfkPacket = subBuilder;
+            break;
+          }
+          case 538: {
+            global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsRequestPacket subBuilder = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsRequestPacket();
+            if (packetCase_ == PacketOneofCase.CommandSuggestionsRequestPacket) {
+              subBuilder.MergeFrom(CommandSuggestionsRequestPacket);
+            }
+            input.ReadMessage(subBuilder);
+            CommandSuggestionsRequestPacket = subBuilder;
+            break;
+          }
+          case 546: {
+            global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsPacket subBuilder = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsPacket();
+            if (packetCase_ == PacketOneofCase.CommandSuggestionsPacket) {
+              subBuilder.MergeFrom(CommandSuggestionsPacket);
+            }
+            input.ReadMessage(subBuilder);
+            CommandSuggestionsPacket = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -4160,6 +4335,33 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
             }
             input.ReadMessage(subBuilder);
             GhostReplayPacket = subBuilder;
+            break;
+          }
+          case 530: {
+            global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerAfkPacket subBuilder = new global::PixelWalker.Networking.Protobuf.WorldPackets.PlayerAfkPacket();
+            if (packetCase_ == PacketOneofCase.PlayerAfkPacket) {
+              subBuilder.MergeFrom(PlayerAfkPacket);
+            }
+            input.ReadMessage(subBuilder);
+            PlayerAfkPacket = subBuilder;
+            break;
+          }
+          case 538: {
+            global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsRequestPacket subBuilder = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsRequestPacket();
+            if (packetCase_ == PacketOneofCase.CommandSuggestionsRequestPacket) {
+              subBuilder.MergeFrom(CommandSuggestionsRequestPacket);
+            }
+            input.ReadMessage(subBuilder);
+            CommandSuggestionsRequestPacket = subBuilder;
+            break;
+          }
+          case 546: {
+            global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsPacket subBuilder = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestionsPacket();
+            if (packetCase_ == PacketOneofCase.CommandSuggestionsPacket) {
+              subBuilder.MergeFrom(CommandSuggestionsPacket);
+            }
+            input.ReadMessage(subBuilder);
+            CommandSuggestionsPacket = subBuilder;
             break;
           }
         }
@@ -20742,6 +20944,263 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
   }
 
   /// <summary>
+  ///
+  /// Sent by the client when the player goes away from or returns to the game.
+  /// The server broadcasts it to everyone else with player_id set.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class PlayerAfkPacket : pb::IMessage<PlayerAfkPacket>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<PlayerAfkPacket> _parser = new pb::MessageParser<PlayerAfkPacket>(() => new PlayerAfkPacket());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<PlayerAfkPacket> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[60]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public PlayerAfkPacket() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public PlayerAfkPacket(PlayerAfkPacket other) : this() {
+      _hasBits0 = other._hasBits0;
+      playerId_ = other.playerId_;
+      afk_ = other.afk_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public PlayerAfkPacket Clone() {
+      return new PlayerAfkPacket(this);
+    }
+
+    /// <summary>Field number for the "player_id" field.</summary>
+    public const int PlayerIdFieldNumber = 1;
+    private readonly static int PlayerIdDefaultValue = 0;
+
+    private int playerId_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PlayerId {
+      get { if ((_hasBits0 & 1) != 0) { return playerId_; } else { return PlayerIdDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        playerId_ = value;
+      }
+    }
+    /// <summary>Gets whether the "player_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasPlayerId {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "player_id" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearPlayerId() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "afk" field.</summary>
+    public const int AfkFieldNumber = 2;
+    private bool afk_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Afk {
+      get { return afk_; }
+      set {
+        afk_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as PlayerAfkPacket);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(PlayerAfkPacket other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (PlayerId != other.PlayerId) return false;
+      if (Afk != other.Afk) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasPlayerId) hash ^= PlayerId.GetHashCode();
+      if (Afk != false) hash ^= Afk.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasPlayerId) {
+        output.WriteRawTag(8);
+        output.WriteInt32(PlayerId);
+      }
+      if (Afk != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(Afk);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasPlayerId) {
+        output.WriteRawTag(8);
+        output.WriteInt32(PlayerId);
+      }
+      if (Afk != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(Afk);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasPlayerId) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PlayerId);
+      }
+      if (Afk != false) {
+        size += 1 + 1;
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(PlayerAfkPacket other) {
+      if (other == null) {
+        return;
+      }
+      if (other.HasPlayerId) {
+        PlayerId = other.PlayerId;
+      }
+      if (other.Afk != false) {
+        Afk = other.Afk;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            PlayerId = input.ReadInt32();
+            break;
+          }
+          case 16: {
+            Afk = input.ReadBool();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            PlayerId = input.ReadInt32();
+            break;
+          }
+          case 16: {
+            Afk = input.ReadBool();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Empty - client requests current game ticks 
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -20759,7 +21218,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[60]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[61]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -20920,7 +21379,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[61]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[62]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -21164,7 +21623,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[62]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[63]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -21330,7 +21789,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[63]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[64]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -21686,7 +22145,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[64]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[65]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -21945,8 +22404,783 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
 
   /// <summary>
   ///
-  /// Requests the replay of a player's best completion of the current published world.
+  /// Asks the server to complete the command being typed. Only needed for arguments
+  /// flagged with server_suggestions in the command tree.
+  /// input is the full chat input including the leading slash, up to the cursor.
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CommandSuggestionsRequestPacket : pb::IMessage<CommandSuggestionsRequestPacket>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CommandSuggestionsRequestPacket> _parser = new pb::MessageParser<CommandSuggestionsRequestPacket>(() => new CommandSuggestionsRequestPacket());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CommandSuggestionsRequestPacket> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[66]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSuggestionsRequestPacket() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSuggestionsRequestPacket(CommandSuggestionsRequestPacket other) : this() {
+      requestId_ = other.requestId_;
+      input_ = other.input_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSuggestionsRequestPacket Clone() {
+      return new CommandSuggestionsRequestPacket(this);
+    }
+
+    /// <summary>Field number for the "request_id" field.</summary>
+    public const int RequestIdFieldNumber = 1;
+    private int requestId_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int RequestId {
+      get { return requestId_; }
+      set {
+        requestId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "input" field.</summary>
+    public const int InputFieldNumber = 2;
+    private string input_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Input {
+      get { return input_; }
+      set {
+        input_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CommandSuggestionsRequestPacket);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CommandSuggestionsRequestPacket other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (RequestId != other.RequestId) return false;
+      if (Input != other.Input) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (RequestId != 0) hash ^= RequestId.GetHashCode();
+      if (Input.Length != 0) hash ^= Input.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (RequestId != 0) {
+        output.WriteRawTag(8);
+        output.WriteInt32(RequestId);
+      }
+      if (Input.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Input);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (RequestId != 0) {
+        output.WriteRawTag(8);
+        output.WriteInt32(RequestId);
+      }
+      if (Input.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Input);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (RequestId != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(RequestId);
+      }
+      if (Input.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Input);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CommandSuggestionsRequestPacket other) {
+      if (other == null) {
+        return;
+      }
+      if (other.RequestId != 0) {
+        RequestId = other.RequestId;
+      }
+      if (other.Input.Length != 0) {
+        Input = other.Input;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            RequestId = input.ReadInt32();
+            break;
+          }
+          case 18: {
+            Input = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            RequestId = input.ReadInt32();
+            break;
+          }
+          case 18: {
+            Input = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  ///
+  /// The completions for a CommandSuggestionsRequestPacket. Each suggestion replaces
+  /// the input between start and start + length.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CommandSuggestionsPacket : pb::IMessage<CommandSuggestionsPacket>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CommandSuggestionsPacket> _parser = new pb::MessageParser<CommandSuggestionsPacket>(() => new CommandSuggestionsPacket());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CommandSuggestionsPacket> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[67]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSuggestionsPacket() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSuggestionsPacket(CommandSuggestionsPacket other) : this() {
+      requestId_ = other.requestId_;
+      start_ = other.start_;
+      length_ = other.length_;
+      suggestions_ = other.suggestions_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSuggestionsPacket Clone() {
+      return new CommandSuggestionsPacket(this);
+    }
+
+    /// <summary>Field number for the "request_id" field.</summary>
+    public const int RequestIdFieldNumber = 1;
+    private int requestId_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int RequestId {
+      get { return requestId_; }
+      set {
+        requestId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "start" field.</summary>
+    public const int StartFieldNumber = 2;
+    private int start_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int Start {
+      get { return start_; }
+      set {
+        start_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "length" field.</summary>
+    public const int LengthFieldNumber = 3;
+    private int length_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int Length {
+      get { return length_; }
+      set {
+        length_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "suggestions" field.</summary>
+    public const int SuggestionsFieldNumber = 4;
+    private static readonly pb::FieldCodec<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestion> _repeated_suggestions_codec
+        = pb::FieldCodec.ForMessage(34, global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestion.Parser);
+    private readonly pbc::RepeatedField<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestion> suggestions_ = new pbc::RepeatedField<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestion>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSuggestion> Suggestions {
+      get { return suggestions_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CommandSuggestionsPacket);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CommandSuggestionsPacket other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (RequestId != other.RequestId) return false;
+      if (Start != other.Start) return false;
+      if (Length != other.Length) return false;
+      if(!suggestions_.Equals(other.suggestions_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (RequestId != 0) hash ^= RequestId.GetHashCode();
+      if (Start != 0) hash ^= Start.GetHashCode();
+      if (Length != 0) hash ^= Length.GetHashCode();
+      hash ^= suggestions_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (RequestId != 0) {
+        output.WriteRawTag(8);
+        output.WriteInt32(RequestId);
+      }
+      if (Start != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(Start);
+      }
+      if (Length != 0) {
+        output.WriteRawTag(24);
+        output.WriteInt32(Length);
+      }
+      suggestions_.WriteTo(output, _repeated_suggestions_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (RequestId != 0) {
+        output.WriteRawTag(8);
+        output.WriteInt32(RequestId);
+      }
+      if (Start != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(Start);
+      }
+      if (Length != 0) {
+        output.WriteRawTag(24);
+        output.WriteInt32(Length);
+      }
+      suggestions_.WriteTo(ref output, _repeated_suggestions_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (RequestId != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(RequestId);
+      }
+      if (Start != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(Start);
+      }
+      if (Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(Length);
+      }
+      size += suggestions_.CalculateSize(_repeated_suggestions_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CommandSuggestionsPacket other) {
+      if (other == null) {
+        return;
+      }
+      if (other.RequestId != 0) {
+        RequestId = other.RequestId;
+      }
+      if (other.Start != 0) {
+        Start = other.Start;
+      }
+      if (other.Length != 0) {
+        Length = other.Length;
+      }
+      suggestions_.Add(other.suggestions_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            RequestId = input.ReadInt32();
+            break;
+          }
+          case 16: {
+            Start = input.ReadInt32();
+            break;
+          }
+          case 24: {
+            Length = input.ReadInt32();
+            break;
+          }
+          case 34: {
+            suggestions_.AddEntriesFrom(input, _repeated_suggestions_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            RequestId = input.ReadInt32();
+            break;
+          }
+          case 16: {
+            Start = input.ReadInt32();
+            break;
+          }
+          case 24: {
+            Length = input.ReadInt32();
+            break;
+          }
+          case 34: {
+            suggestions_.AddEntriesFrom(ref input, _repeated_suggestions_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CommandSuggestion : pb::IMessage<CommandSuggestion>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CommandSuggestion> _parser = new pb::MessageParser<CommandSuggestion>(() => new CommandSuggestion());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CommandSuggestion> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[68]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSuggestion() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSuggestion(CommandSuggestion other) : this() {
+      text_ = other.text_;
+      tooltip_ = other.tooltip_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSuggestion Clone() {
+      return new CommandSuggestion(this);
+    }
+
+    /// <summary>Field number for the "text" field.</summary>
+    public const int TextFieldNumber = 1;
+    private string text_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Text {
+      get { return text_; }
+      set {
+        text_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "tooltip" field.</summary>
+    public const int TooltipFieldNumber = 2;
+    private string tooltip_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Tooltip {
+      get { return tooltip_; }
+      set {
+        tooltip_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CommandSuggestion);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CommandSuggestion other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Text != other.Text) return false;
+      if (Tooltip != other.Tooltip) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Text.Length != 0) hash ^= Text.GetHashCode();
+      if (Tooltip.Length != 0) hash ^= Tooltip.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Text.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Text);
+      }
+      if (Tooltip.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Tooltip);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Text.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Text);
+      }
+      if (Tooltip.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Tooltip);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Text.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Text);
+      }
+      if (Tooltip.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Tooltip);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CommandSuggestion other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Text.Length != 0) {
+        Text = other.Text;
+      }
+      if (other.Tooltip.Length != 0) {
+        Tooltip = other.Tooltip;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Text = input.ReadString();
+            break;
+          }
+          case 18: {
+            Tooltip = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Text = input.ReadString();
+            break;
+          }
+          case 18: {
+            Tooltip = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GhostReplayRequestPacket : pb::IMessage<GhostReplayRequestPacket>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -21962,7 +23196,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[65]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[69]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -22165,7 +23399,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[66]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[70]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -22477,7 +23711,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[67]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[71]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -22730,7 +23964,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[68]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[72]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -23350,7 +24584,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[69]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[73]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -23383,6 +24617,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       worldState_ = other.worldState_ != null ? other.worldState_.Clone() : null;
       ticksElapsed_ = other.ticksElapsed_;
       auraColor_ = other.auraColor_;
+      isAfk_ = other.isAfk_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -23551,6 +24786,18 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       }
     }
 
+    /// <summary>Field number for the "is_afk" field.</summary>
+    public const int IsAfkFieldNumber = 14;
+    private bool isAfk_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool IsAfk {
+      get { return isAfk_; }
+      set {
+        isAfk_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -23579,6 +24826,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       if (!object.Equals(WorldState, other.WorldState)) return false;
       if (TicksElapsed != other.TicksElapsed) return false;
       if (AuraColor != other.AuraColor) return false;
+      if (IsAfk != other.IsAfk) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -23599,6 +24847,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       if (worldState_ != null) hash ^= WorldState.GetHashCode();
       if (TicksElapsed != 0) hash ^= TicksElapsed.GetHashCode();
       if (AuraColor != 0) hash ^= AuraColor.GetHashCode();
+      if (IsAfk != false) hash ^= IsAfk.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -23669,6 +24918,10 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
         output.WriteRawTag(104);
         output.WriteUInt32(AuraColor);
       }
+      if (IsAfk != false) {
+        output.WriteRawTag(112);
+        output.WriteBool(IsAfk);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -23731,6 +24984,10 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
         output.WriteRawTag(104);
         output.WriteUInt32(AuraColor);
       }
+      if (IsAfk != false) {
+        output.WriteRawTag(112);
+        output.WriteBool(IsAfk);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -23779,6 +25036,9 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       }
       if (AuraColor != 0) {
         size += 1 + pb::CodedOutputStream.ComputeUInt32Size(AuraColor);
+      }
+      if (IsAfk != false) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -23839,6 +25099,9 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       }
       if (other.AuraColor != 0) {
         AuraColor = other.AuraColor;
+      }
+      if (other.IsAfk != false) {
+        IsAfk = other.IsAfk;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -23918,6 +25181,10 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
           }
           case 104: {
             AuraColor = input.ReadUInt32();
+            break;
+          }
+          case 112: {
+            IsAfk = input.ReadBool();
             break;
           }
         }
@@ -24000,6 +25267,10 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
             AuraColor = input.ReadUInt32();
             break;
           }
+          case 112: {
+            IsAfk = input.ReadBool();
+            break;
+          }
         }
       }
     }
@@ -24022,7 +25293,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[70]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[74]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -24048,6 +25319,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       canChangeWorldSettings_ = other.canChangeWorldSettings_;
       availableCommands_ = other.availableCommands_.Clone();
       canManageLabels_ = other.canManageLabels_;
+      commandTree_ = other.commandTree_ != null ? other.commandTree_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -24128,6 +25400,21 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       }
     }
 
+    /// <summary>Field number for the "command_tree" field.</summary>
+    public const int CommandTreeFieldNumber = 7;
+    private global::PixelWalker.Networking.Protobuf.WorldPackets.CommandTree commandTree_;
+    /// <summary>
+    /// Only sent to the player themselves, alongside available_commands.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::PixelWalker.Networking.Protobuf.WorldPackets.CommandTree CommandTree {
+      get { return commandTree_; }
+      set {
+        commandTree_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -24149,6 +25436,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       if (CanChangeWorldSettings != other.CanChangeWorldSettings) return false;
       if(!availableCommands_.Equals(other.availableCommands_)) return false;
       if (CanManageLabels != other.CanManageLabels) return false;
+      if (!object.Equals(CommandTree, other.CommandTree)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -24162,6 +25450,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       if (CanChangeWorldSettings != false) hash ^= CanChangeWorldSettings.GetHashCode();
       hash ^= availableCommands_.GetHashCode();
       if (CanManageLabels != false) hash ^= CanManageLabels.GetHashCode();
+      if (commandTree_ != null) hash ^= CommandTree.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -24201,6 +25490,10 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
         output.WriteRawTag(48);
         output.WriteBool(CanManageLabels);
       }
+      if (commandTree_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(CommandTree);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -24232,6 +25525,10 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
         output.WriteRawTag(48);
         output.WriteBool(CanManageLabels);
       }
+      if (commandTree_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(CommandTree);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -24257,6 +25554,9 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       size += availableCommands_.CalculateSize(_repeated_availableCommands_codec);
       if (CanManageLabels != false) {
         size += 1 + 1;
+      }
+      if (commandTree_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CommandTree);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -24285,6 +25585,12 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
       availableCommands_.Add(other.availableCommands_);
       if (other.CanManageLabels != false) {
         CanManageLabels = other.CanManageLabels;
+      }
+      if (other.commandTree_ != null) {
+        if (commandTree_ == null) {
+          CommandTree = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandTree();
+        }
+        CommandTree.MergeFrom(other.CommandTree);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -24327,6 +25633,13 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
           }
           case 48: {
             CanManageLabels = input.ReadBool();
+            break;
+          }
+          case 58: {
+            if (commandTree_ == null) {
+              CommandTree = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandTree();
+            }
+            input.ReadMessage(CommandTree);
             break;
           }
         }
@@ -24372,10 +25685,1503 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
             CanManageLabels = input.ReadBool();
             break;
           }
+          case 58: {
+            if (commandTree_ == null) {
+              CommandTree = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandTree();
+            }
+            input.ReadMessage(CommandTree);
+            break;
+          }
         }
       }
     }
     #endif
+
+  }
+
+  /// <summary>
+  ///
+  /// The commands a player can use, as a tree of literals and arguments.
+  /// Nodes are flattened into a list and reference each other by index; index 0 is the root.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CommandTree : pb::IMessage<CommandTree>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CommandTree> _parser = new pb::MessageParser<CommandTree>(() => new CommandTree());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CommandTree> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[75]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandTree() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandTree(CommandTree other) : this() {
+      nodes_ = other.nodes_.Clone();
+      selectorKeys_ = other.selectorKeys_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandTree Clone() {
+      return new CommandTree(this);
+    }
+
+    /// <summary>Field number for the "nodes" field.</summary>
+    public const int NodesFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode> _repeated_nodes_codec
+        = pb::FieldCodec.ForMessage(10, global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Parser);
+    private readonly pbc::RepeatedField<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode> nodes_ = new pbc::RepeatedField<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode> Nodes {
+      get { return nodes_; }
+    }
+
+    /// <summary>Field number for the "selector_keys" field.</summary>
+    public const int SelectorKeysFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSelectorKey> _repeated_selectorKeys_codec
+        = pb::FieldCodec.ForMessage(18, global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSelectorKey.Parser);
+    private readonly pbc::RepeatedField<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSelectorKey> selectorKeys_ = new pbc::RepeatedField<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSelectorKey>();
+    /// <summary>
+    /// Keys usable inside selector brackets, like @a[coins>=5].
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::PixelWalker.Networking.Protobuf.WorldPackets.CommandSelectorKey> SelectorKeys {
+      get { return selectorKeys_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CommandTree);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CommandTree other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!nodes_.Equals(other.nodes_)) return false;
+      if(!selectorKeys_.Equals(other.selectorKeys_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= nodes_.GetHashCode();
+      hash ^= selectorKeys_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      nodes_.WriteTo(output, _repeated_nodes_codec);
+      selectorKeys_.WriteTo(output, _repeated_selectorKeys_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      nodes_.WriteTo(ref output, _repeated_nodes_codec);
+      selectorKeys_.WriteTo(ref output, _repeated_selectorKeys_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += nodes_.CalculateSize(_repeated_nodes_codec);
+      size += selectorKeys_.CalculateSize(_repeated_selectorKeys_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CommandTree other) {
+      if (other == null) {
+        return;
+      }
+      nodes_.Add(other.nodes_);
+      selectorKeys_.Add(other.selectorKeys_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            nodes_.AddEntriesFrom(input, _repeated_nodes_codec);
+            break;
+          }
+          case 18: {
+            selectorKeys_.AddEntriesFrom(input, _repeated_selectorKeys_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            nodes_.AddEntriesFrom(ref input, _repeated_nodes_codec);
+            break;
+          }
+          case 18: {
+            selectorKeys_.AddEntriesFrom(ref input, _repeated_selectorKeys_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CommandSelectorKey : pb::IMessage<CommandSelectorKey>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CommandSelectorKey> _parser = new pb::MessageParser<CommandSelectorKey>(() => new CommandSelectorKey());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CommandSelectorKey> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[76]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSelectorKey() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSelectorKey(CommandSelectorKey other) : this() {
+      name_ = other.name_;
+      type_ = other.type_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandSelectorKey Clone() {
+      return new CommandSelectorKey(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "type" field.</summary>
+    public const int TypeFieldNumber = 2;
+    private string type_ = "";
+    /// <summary>
+    /// "bool", "number" or "string". Only number keys can be compared with &lt; &lt;= > >=.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Type {
+      get { return type_; }
+      set {
+        type_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CommandSelectorKey);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CommandSelectorKey other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Type != other.Type) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Type.Length != 0) hash ^= Type.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Type.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Type);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Type.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Type);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Type.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Type);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CommandSelectorKey other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Type.Length != 0) {
+        Type = other.Type;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Type = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Type = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CommandNode : pb::IMessage<CommandNode>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CommandNode> _parser = new pb::MessageParser<CommandNode>(() => new CommandNode());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CommandNode> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[77]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandNode() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandNode(CommandNode other) : this() {
+      _hasBits0 = other._hasBits0;
+      type_ = other.type_;
+      name_ = other.name_;
+      children_ = other.children_.Clone();
+      executable_ = other.executable_;
+      redirect_ = other.redirect_;
+      description_ = other.description_;
+      argument_ = other.argument_ != null ? other.argument_.Clone() : null;
+      hidden_ = other.hidden_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandNode Clone() {
+      return new CommandNode(this);
+    }
+
+    /// <summary>Field number for the "type" field.</summary>
+    public const int TypeFieldNumber = 1;
+    private global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType type_ = global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType.Root;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType Type {
+      get { return type_; }
+      set {
+        type_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 2;
+    private string name_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "children" field.</summary>
+    public const int ChildrenFieldNumber = 3;
+    private static readonly pb::FieldCodec<int> _repeated_children_codec
+        = pb::FieldCodec.ForInt32(26);
+    private readonly pbc::RepeatedField<int> children_ = new pbc::RepeatedField<int>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<int> Children {
+      get { return children_; }
+    }
+
+    /// <summary>Field number for the "executable" field.</summary>
+    public const int ExecutableFieldNumber = 4;
+    private bool executable_;
+    /// <summary>
+    /// The input can end at this node.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Executable {
+      get { return executable_; }
+      set {
+        executable_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "redirect" field.</summary>
+    public const int RedirectFieldNumber = 5;
+    private readonly static int RedirectDefaultValue = 0;
+
+    private int redirect_;
+    /// <summary>
+    /// Aliases point at the node they stand in for and use its children and executable flag.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int Redirect {
+      get { if ((_hasBits0 & 1) != 0) { return redirect_; } else { return RedirectDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        redirect_ = value;
+      }
+    }
+    /// <summary>Gets whether the "redirect" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasRedirect {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "redirect" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearRedirect() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "description" field.</summary>
+    public const int DescriptionFieldNumber = 6;
+    private string description_ = "";
+    /// <summary>
+    /// Only set on top level commands.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Description {
+      get { return description_; }
+      set {
+        description_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "argument" field.</summary>
+    public const int ArgumentFieldNumber = 7;
+    private global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument argument_;
+    /// <summary>
+    /// Only set on argument nodes.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument Argument {
+      get { return argument_; }
+      set {
+        argument_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "hidden" field.</summary>
+    public const int HiddenFieldNumber = 8;
+    private bool hidden_;
+    /// <summary>
+    /// Still accepted, but left out of usage and suggestions, like an older way to write a command.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Hidden {
+      get { return hidden_; }
+      set {
+        hidden_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CommandNode);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CommandNode other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Type != other.Type) return false;
+      if (Name != other.Name) return false;
+      if(!children_.Equals(other.children_)) return false;
+      if (Executable != other.Executable) return false;
+      if (Redirect != other.Redirect) return false;
+      if (Description != other.Description) return false;
+      if (!object.Equals(Argument, other.Argument)) return false;
+      if (Hidden != other.Hidden) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Type != global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType.Root) hash ^= Type.GetHashCode();
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      hash ^= children_.GetHashCode();
+      if (Executable != false) hash ^= Executable.GetHashCode();
+      if (HasRedirect) hash ^= Redirect.GetHashCode();
+      if (Description.Length != 0) hash ^= Description.GetHashCode();
+      if (argument_ != null) hash ^= Argument.GetHashCode();
+      if (Hidden != false) hash ^= Hidden.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Type != global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType.Root) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Type);
+      }
+      if (Name.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Name);
+      }
+      children_.WriteTo(output, _repeated_children_codec);
+      if (Executable != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(Executable);
+      }
+      if (HasRedirect) {
+        output.WriteRawTag(40);
+        output.WriteInt32(Redirect);
+      }
+      if (Description.Length != 0) {
+        output.WriteRawTag(50);
+        output.WriteString(Description);
+      }
+      if (argument_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(Argument);
+      }
+      if (Hidden != false) {
+        output.WriteRawTag(64);
+        output.WriteBool(Hidden);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Type != global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType.Root) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Type);
+      }
+      if (Name.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Name);
+      }
+      children_.WriteTo(ref output, _repeated_children_codec);
+      if (Executable != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(Executable);
+      }
+      if (HasRedirect) {
+        output.WriteRawTag(40);
+        output.WriteInt32(Redirect);
+      }
+      if (Description.Length != 0) {
+        output.WriteRawTag(50);
+        output.WriteString(Description);
+      }
+      if (argument_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(Argument);
+      }
+      if (Hidden != false) {
+        output.WriteRawTag(64);
+        output.WriteBool(Hidden);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Type != global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType.Root) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
+      }
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      size += children_.CalculateSize(_repeated_children_codec);
+      if (Executable != false) {
+        size += 1 + 1;
+      }
+      if (HasRedirect) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(Redirect);
+      }
+      if (Description.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Description);
+      }
+      if (argument_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Argument);
+      }
+      if (Hidden != false) {
+        size += 1 + 1;
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CommandNode other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Type != global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType.Root) {
+        Type = other.Type;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      children_.Add(other.children_);
+      if (other.Executable != false) {
+        Executable = other.Executable;
+      }
+      if (other.HasRedirect) {
+        Redirect = other.Redirect;
+      }
+      if (other.Description.Length != 0) {
+        Description = other.Description;
+      }
+      if (other.argument_ != null) {
+        if (argument_ == null) {
+          Argument = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument();
+        }
+        Argument.MergeFrom(other.Argument);
+      }
+      if (other.Hidden != false) {
+        Hidden = other.Hidden;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            Type = (global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType) input.ReadEnum();
+            break;
+          }
+          case 18: {
+            Name = input.ReadString();
+            break;
+          }
+          case 26:
+          case 24: {
+            children_.AddEntriesFrom(input, _repeated_children_codec);
+            break;
+          }
+          case 32: {
+            Executable = input.ReadBool();
+            break;
+          }
+          case 40: {
+            Redirect = input.ReadInt32();
+            break;
+          }
+          case 50: {
+            Description = input.ReadString();
+            break;
+          }
+          case 58: {
+            if (argument_ == null) {
+              Argument = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument();
+            }
+            input.ReadMessage(Argument);
+            break;
+          }
+          case 64: {
+            Hidden = input.ReadBool();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            Type = (global::PixelWalker.Networking.Protobuf.WorldPackets.CommandNode.Types.NodeType) input.ReadEnum();
+            break;
+          }
+          case 18: {
+            Name = input.ReadString();
+            break;
+          }
+          case 26:
+          case 24: {
+            children_.AddEntriesFrom(ref input, _repeated_children_codec);
+            break;
+          }
+          case 32: {
+            Executable = input.ReadBool();
+            break;
+          }
+          case 40: {
+            Redirect = input.ReadInt32();
+            break;
+          }
+          case 50: {
+            Description = input.ReadString();
+            break;
+          }
+          case 58: {
+            if (argument_ == null) {
+              Argument = new global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument();
+            }
+            input.ReadMessage(Argument);
+            break;
+          }
+          case 64: {
+            Hidden = input.ReadBool();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the CommandNode message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      public enum NodeType {
+        [pbr::OriginalName("ROOT")] Root = 0,
+        [pbr::OriginalName("LITERAL")] Literal = 1,
+        [pbr::OriginalName("ARGUMENT")] Argument = 2,
+      }
+
+    }
+    #endregion
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CommandArgument : pb::IMessage<CommandArgument>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CommandArgument> _parser = new pb::MessageParser<CommandArgument>(() => new CommandArgument());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CommandArgument> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[78]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandArgument() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandArgument(CommandArgument other) : this() {
+      _hasBits0 = other._hasBits0;
+      type_ = other.type_;
+      min_ = other.min_;
+      max_ = other.max_;
+      choices_ = other.choices_.Clone();
+      choiceAliases_ = other.choiceAliases_.Clone();
+      multiple_ = other.multiple_;
+      allowSelectors_ = other.allowSelectors_;
+      serverSuggestions_ = other.serverSuggestions_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CommandArgument Clone() {
+      return new CommandArgument(this);
+    }
+
+    /// <summary>Field number for the "type" field.</summary>
+    public const int TypeFieldNumber = 1;
+    private global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType type_ = global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType.Bool;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType Type {
+      get { return type_; }
+      set {
+        type_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "min" field.</summary>
+    public const int MinFieldNumber = 2;
+    private readonly static double MinDefaultValue = 0D;
+
+    private double min_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public double Min {
+      get { if ((_hasBits0 & 1) != 0) { return min_; } else { return MinDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        min_ = value;
+      }
+    }
+    /// <summary>Gets whether the "min" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasMin {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "min" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearMin() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "max" field.</summary>
+    public const int MaxFieldNumber = 3;
+    private readonly static double MaxDefaultValue = 0D;
+
+    private double max_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public double Max {
+      get { if ((_hasBits0 & 2) != 0) { return max_; } else { return MaxDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        max_ = value;
+      }
+    }
+    /// <summary>Gets whether the "max" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasMax {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "max" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearMax() {
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "choices" field.</summary>
+    public const int ChoicesFieldNumber = 4;
+    private static readonly pb::FieldCodec<string> _repeated_choices_codec
+        = pb::FieldCodec.ForString(34);
+    private readonly pbc::RepeatedField<string> choices_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// CHOICE: the allowed values. WORD and STRING: values to suggest, though others are allowed too.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> Choices {
+      get { return choices_; }
+    }
+
+    /// <summary>Field number for the "choice_aliases" field.</summary>
+    public const int ChoiceAliasesFieldNumber = 5;
+    private static readonly pb::FieldCodec<string> _repeated_choiceAliases_codec
+        = pb::FieldCodec.ForString(42);
+    private readonly pbc::RepeatedField<string> choiceAliases_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Accepted values for CHOICE that aren't suggested.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> ChoiceAliases {
+      get { return choiceAliases_; }
+    }
+
+    /// <summary>Field number for the "multiple" field.</summary>
+    public const int MultipleFieldNumber = 6;
+    private bool multiple_;
+    /// <summary>
+    /// PLAYER: whether the argument can match more than one player.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Multiple {
+      get { return multiple_; }
+      set {
+        multiple_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "allow_selectors" field.</summary>
+    public const int AllowSelectorsFieldNumber = 7;
+    private bool allowSelectors_;
+    /// <summary>
+    /// PLAYER: whether selectors like @a are accepted.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool AllowSelectors {
+      get { return allowSelectors_; }
+      set {
+        allowSelectors_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "server_suggestions" field.</summary>
+    public const int ServerSuggestionsFieldNumber = 8;
+    private bool serverSuggestions_;
+    /// <summary>
+    /// Suggestions for this argument have to be requested with CommandSuggestionsRequestPacket.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool ServerSuggestions {
+      get { return serverSuggestions_; }
+      set {
+        serverSuggestions_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CommandArgument);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CommandArgument other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Type != other.Type) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseDoubleEqualityComparer.Equals(Min, other.Min)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseDoubleEqualityComparer.Equals(Max, other.Max)) return false;
+      if(!choices_.Equals(other.choices_)) return false;
+      if(!choiceAliases_.Equals(other.choiceAliases_)) return false;
+      if (Multiple != other.Multiple) return false;
+      if (AllowSelectors != other.AllowSelectors) return false;
+      if (ServerSuggestions != other.ServerSuggestions) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Type != global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType.Bool) hash ^= Type.GetHashCode();
+      if (HasMin) hash ^= pbc::ProtobufEqualityComparers.BitwiseDoubleEqualityComparer.GetHashCode(Min);
+      if (HasMax) hash ^= pbc::ProtobufEqualityComparers.BitwiseDoubleEqualityComparer.GetHashCode(Max);
+      hash ^= choices_.GetHashCode();
+      hash ^= choiceAliases_.GetHashCode();
+      if (Multiple != false) hash ^= Multiple.GetHashCode();
+      if (AllowSelectors != false) hash ^= AllowSelectors.GetHashCode();
+      if (ServerSuggestions != false) hash ^= ServerSuggestions.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Type != global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType.Bool) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Type);
+      }
+      if (HasMin) {
+        output.WriteRawTag(17);
+        output.WriteDouble(Min);
+      }
+      if (HasMax) {
+        output.WriteRawTag(25);
+        output.WriteDouble(Max);
+      }
+      choices_.WriteTo(output, _repeated_choices_codec);
+      choiceAliases_.WriteTo(output, _repeated_choiceAliases_codec);
+      if (Multiple != false) {
+        output.WriteRawTag(48);
+        output.WriteBool(Multiple);
+      }
+      if (AllowSelectors != false) {
+        output.WriteRawTag(56);
+        output.WriteBool(AllowSelectors);
+      }
+      if (ServerSuggestions != false) {
+        output.WriteRawTag(64);
+        output.WriteBool(ServerSuggestions);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Type != global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType.Bool) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Type);
+      }
+      if (HasMin) {
+        output.WriteRawTag(17);
+        output.WriteDouble(Min);
+      }
+      if (HasMax) {
+        output.WriteRawTag(25);
+        output.WriteDouble(Max);
+      }
+      choices_.WriteTo(ref output, _repeated_choices_codec);
+      choiceAliases_.WriteTo(ref output, _repeated_choiceAliases_codec);
+      if (Multiple != false) {
+        output.WriteRawTag(48);
+        output.WriteBool(Multiple);
+      }
+      if (AllowSelectors != false) {
+        output.WriteRawTag(56);
+        output.WriteBool(AllowSelectors);
+      }
+      if (ServerSuggestions != false) {
+        output.WriteRawTag(64);
+        output.WriteBool(ServerSuggestions);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Type != global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType.Bool) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
+      }
+      if (HasMin) {
+        size += 1 + 8;
+      }
+      if (HasMax) {
+        size += 1 + 8;
+      }
+      size += choices_.CalculateSize(_repeated_choices_codec);
+      size += choiceAliases_.CalculateSize(_repeated_choiceAliases_codec);
+      if (Multiple != false) {
+        size += 1 + 1;
+      }
+      if (AllowSelectors != false) {
+        size += 1 + 1;
+      }
+      if (ServerSuggestions != false) {
+        size += 1 + 1;
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CommandArgument other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Type != global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType.Bool) {
+        Type = other.Type;
+      }
+      if (other.HasMin) {
+        Min = other.Min;
+      }
+      if (other.HasMax) {
+        Max = other.Max;
+      }
+      choices_.Add(other.choices_);
+      choiceAliases_.Add(other.choiceAliases_);
+      if (other.Multiple != false) {
+        Multiple = other.Multiple;
+      }
+      if (other.AllowSelectors != false) {
+        AllowSelectors = other.AllowSelectors;
+      }
+      if (other.ServerSuggestions != false) {
+        ServerSuggestions = other.ServerSuggestions;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            Type = (global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType) input.ReadEnum();
+            break;
+          }
+          case 17: {
+            Min = input.ReadDouble();
+            break;
+          }
+          case 25: {
+            Max = input.ReadDouble();
+            break;
+          }
+          case 34: {
+            choices_.AddEntriesFrom(input, _repeated_choices_codec);
+            break;
+          }
+          case 42: {
+            choiceAliases_.AddEntriesFrom(input, _repeated_choiceAliases_codec);
+            break;
+          }
+          case 48: {
+            Multiple = input.ReadBool();
+            break;
+          }
+          case 56: {
+            AllowSelectors = input.ReadBool();
+            break;
+          }
+          case 64: {
+            ServerSuggestions = input.ReadBool();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            Type = (global::PixelWalker.Networking.Protobuf.WorldPackets.CommandArgument.Types.ArgumentType) input.ReadEnum();
+            break;
+          }
+          case 17: {
+            Min = input.ReadDouble();
+            break;
+          }
+          case 25: {
+            Max = input.ReadDouble();
+            break;
+          }
+          case 34: {
+            choices_.AddEntriesFrom(ref input, _repeated_choices_codec);
+            break;
+          }
+          case 42: {
+            choiceAliases_.AddEntriesFrom(ref input, _repeated_choiceAliases_codec);
+            break;
+          }
+          case 48: {
+            Multiple = input.ReadBool();
+            break;
+          }
+          case 56: {
+            AllowSelectors = input.ReadBool();
+            break;
+          }
+          case 64: {
+            ServerSuggestions = input.ReadBool();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the CommandArgument message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      public enum ArgumentType {
+        [pbr::OriginalName("BOOL")] Bool = 0,
+        [pbr::OriginalName("INTEGER")] Integer = 1,
+        [pbr::OriginalName("DOUBLE")] Double = 2,
+        /// <summary>
+        /// A single word without spaces.
+        /// </summary>
+        [pbr::OriginalName("WORD")] Word = 3,
+        /// <summary>
+        /// A single word, or a quoted string with spaces.
+        /// </summary>
+        [pbr::OriginalName("STRING")] String = 4,
+        /// <summary>
+        /// The rest of the input.
+        /// </summary>
+        [pbr::OriginalName("GREEDY_STRING")] GreedyString = 5,
+        /// <summary>
+        /// A username, #id or (if allow_selectors) a selector like @a[team=red].
+        /// </summary>
+        [pbr::OriginalName("PLAYER")] Player = 6,
+        /// <summary>
+        /// One of the values in choices (or choice_aliases).
+        /// </summary>
+        [pbr::OriginalName("CHOICE")] Choice = 7,
+        /// <summary>
+        /// A block coordinate. ~ is relative to the sender, like ~ or ~-5.
+        /// </summary>
+        [pbr::OriginalName("COORDINATE")] Coordinate = 8,
+        /// <summary>
+        /// The name of a top level command.
+        /// </summary>
+        [pbr::OriginalName("COMMAND")] Command = 9,
+      }
+
+    }
+    #endregion
 
   }
 
@@ -24394,7 +27200,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[71]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[79]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -25497,7 +28303,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[72]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[80]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -25810,7 +28616,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[73]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[81]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -26049,7 +28855,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[74]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[82]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -26289,7 +29095,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[75]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[83]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -26597,7 +29403,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[76]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[84]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -27426,7 +30232,7 @@ namespace PixelWalker.Networking.Protobuf.WorldPackets {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[77]; }
+      get { return global::PixelWalker.Networking.Protobuf.WorldPackets.WorldReflection.Descriptor.MessageTypes[85]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

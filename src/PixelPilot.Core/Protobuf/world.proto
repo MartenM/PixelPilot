@@ -40,6 +40,7 @@ message WorldPacket {
         GameTicksSyncRequestPacket game_ticks_sync_request_packet = 42;
         GameTicksSyncResponsePacket game_ticks_sync_response_packet = 43;
         PlayerLeaderboardUpdatePacket player_leaderboard_update_packet = 60;
+        PlayerAfkPacket player_afk_packet = 66;
 
         /* Friend packets - Pushed by the server when a friendship or request changes */
         FriendRequestPacket friend_request_packet = 62;
@@ -48,6 +49,10 @@ message WorldPacket {
         /* Ghost replay packets - Replays of world library completions */
         GhostReplayRequestPacket ghost_replay_request_packet = 64;
         GhostReplayPacket ghost_replay_packet = 65;
+
+        /* Command packets - Suggestions for arguments the client can't complete on its own */
+        CommandSuggestionsRequestPacket command_suggestions_request_packet = 67;
+        CommandSuggestionsPacket command_suggestions_packet = 68;
 
         /* World packets - Mostly send out by the server */
         WorldReloadedPacket world_reloaded_packet = 26;
@@ -536,6 +541,15 @@ message PlayerWoot {
     bool active = 2;
 }
 
+/*
+ * Sent by the client when the player goes away from or returns to the game.
+ * The server broadcasts it to everyone else with player_id set.
+ */
+message PlayerAfkPacket {
+    optional int32 player_id = 1;
+    bool afk = 2;
+}
+
 message GameTicksSyncRequestPacket {
     /* Empty - client requests current game ticks */
 }
@@ -577,6 +591,32 @@ message FriendUpdatePacket {
 /*
  * Requests the replay of a player's best completion of the current published world.
  */
+/*
+ * Asks the server to complete the command being typed. Only needed for arguments
+ * flagged with server_suggestions in the command tree.
+ * input is the full chat input including the leading slash, up to the cursor.
+ */
+message CommandSuggestionsRequestPacket {
+    int32 request_id = 1;
+    string input = 2;
+}
+
+/*
+ * The completions for a CommandSuggestionsRequestPacket. Each suggestion replaces
+ * the input between start and start + length.
+ */
+message CommandSuggestionsPacket {
+    int32 request_id = 1;
+    int32 start = 2;
+    int32 length = 3;
+    repeated CommandSuggestion suggestions = 4;
+}
+
+message CommandSuggestion {
+    string text = 1;
+    string tooltip = 2;
+}
+
 message GhostReplayRequestPacket {
     string account_id = 1;
 }
@@ -634,6 +674,7 @@ message PlayerProperties {
     int32 ticks_elapsed = 12;
     // 0xRRGGBB
     uint32 aura_color = 13;
+    bool is_afk = 14;
 }
 
 message PlayerRights {
@@ -644,6 +685,83 @@ message PlayerRights {
 
     repeated string available_commands = 5;
     bool can_manage_labels = 6;
+
+    // Only sent to the player themselves, alongside available_commands.
+    CommandTree command_tree = 7;
+}
+
+/*
+ * The commands a player can use, as a tree of literals and arguments.
+ * Nodes are flattened into a list and reference each other by index; index 0 is the root.
+ */
+message CommandTree {
+    repeated CommandNode nodes = 1;
+    // Keys usable inside selector brackets, like @a[coins>=5].
+    repeated CommandSelectorKey selector_keys = 2;
+}
+
+message CommandSelectorKey {
+    string name = 1;
+    // "bool", "number" or "string". Only number keys can be compared with < <= > >=.
+    string type = 2;
+}
+
+message CommandNode {
+    enum NodeType {
+        ROOT = 0;
+        LITERAL = 1;
+        ARGUMENT = 2;
+    }
+
+    NodeType type = 1;
+    string name = 2;
+    repeated int32 children = 3;
+    // The input can end at this node.
+    bool executable = 4;
+    // Aliases point at the node they stand in for and use its children and executable flag.
+    optional int32 redirect = 5;
+    // Only set on top level commands.
+    string description = 6;
+    // Only set on argument nodes.
+    CommandArgument argument = 7;
+    // Still accepted, but left out of usage and suggestions, like an older way to write a command.
+    bool hidden = 8;
+}
+
+message CommandArgument {
+    enum ArgumentType {
+        BOOL = 0;
+        INTEGER = 1;
+        DOUBLE = 2;
+        // A single word without spaces.
+        WORD = 3;
+        // A single word, or a quoted string with spaces.
+        STRING = 4;
+        // The rest of the input.
+        GREEDY_STRING = 5;
+        // A username, #id or (if allow_selectors) a selector like @a[team=red].
+        PLAYER = 6;
+        // One of the values in choices (or choice_aliases).
+        CHOICE = 7;
+        // A block coordinate. ~ is relative to the sender, like ~ or ~-5.
+        COORDINATE = 8;
+        // The name of a top level command.
+        COMMAND = 9;
+    }
+
+    ArgumentType type = 1;
+    optional double min = 2;
+    optional double max = 3;
+    // CHOICE: the allowed values. WORD and STRING: values to suggest, though others are allowed too.
+    repeated string choices = 4;
+    // Accepted values for CHOICE that aren't suggested.
+    repeated string choice_aliases = 5;
+    // PLAYER: whether the argument can match more than one player.
+    bool multiple = 6;
+    // PLAYER: whether selectors like @a are accepted.
+    bool allow_selectors = 7;
+    // Suggestions for this argument have to be requested with CommandSuggestionsRequestPacket.
+    bool server_suggestions = 8;
 }
 
 message WorldMeta {
